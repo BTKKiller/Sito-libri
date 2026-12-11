@@ -223,7 +223,7 @@
       "titolo": "Titoli di coda",
       "autore": "giorgia-morey",
       "genere": "Romanzi",
-      "descrizione": "Una ragazza, cinque anni e una storia da ricominciare.",
+      "descrizione": "Un romanzo di Giorgia Morey: la storia di una ragazza e di cinque anni della sua vita.",
       "copertina": "assets/copertine/titoli-di-coda.jpg",
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
       "negozio": "Amazon",
@@ -353,19 +353,20 @@
     }
   ],
   "novita": {
-    "uscite": [],
+    "uscite": [
+      "Delitto alla Vigilia",
+      "Una lettera per Natale",
+      "Natale sotto Chiave",
+      "Il mio calendario dell'Avvento"
+    ],
     "consiglio": {
-      "titolo": "",
-      "testo": ""
+      "titolo": "Titoli di coda",
+      "testo": "Il romanzo di Giorgia Morey che vi consigliamo questo mese: perfetto per le sere d'inverno, sotto una coperta. Si legge anche gratis con Kindle Unlimited."
     },
     "speciale": {
       "titolo": "Da leggere e giocare a Natale",
       "libri": [
-        "Delitto alla Vigilia",
-        "Una lettera per Natale",
-        "Natale sotto Chiave",
         "La Grande Sfida di Natale",
-        "Il mio calendario dell'Avvento",
         "Il mio libro di giochi di Natale",
         "Il mio libro da colorare di Natale",
         "Il Natale di una volta",
