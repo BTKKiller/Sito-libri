@@ -82,9 +82,9 @@ h3 { font-size: 1.15rem; margin: .1em 0 .2em; }
 /* Autori */
 .autore-blocco { padding-block: 2rem; border-top: 1px solid var(--bordo); scroll-margin-top: 5rem; }
 .autore-blocco:first-of-type { border-top: 0; }
-.autore-testa { display: flex; gap: 1.2rem; align-items: center; margin-bottom: 1.5rem; }
+.autore-testa { display: flex; gap: 1.2rem; align-items: flex-start; margin-bottom: 1.5rem; }
 .autore-testa h2 { margin: 0 0 .2rem; }
-.autore-testa p { margin: 0; color: var(--testo-leggero); }
+.autore-testa p { margin: 0; color: var(--testo-leggero); max-width: 65ch; }
 .foto { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
 .foto-vuota { display: grid; place-items: center; background: var(--verde); color: var(--carta); font-family: var(--serif); font-size: 2rem; }
 

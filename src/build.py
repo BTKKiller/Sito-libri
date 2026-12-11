@@ -97,13 +97,19 @@ def griglia(libri):
     return '<div class="griglia">' + "\n".join(scheda(l) for l in libri) + "</div>"
 
 
+def foto_autore(a):
+    if a.get("foto"):
+        return f'<img class="foto" src="{e(a["foto"])}" alt="Foto di {e(a["nome"])}">'
+    return f'<span class="foto foto-vuota" aria-hidden="true">{e(a["nome"][:1])}</span>'
+
+
 def elenco_autori():
     righe = []
     for a in DATI["autori"]:
         n = sum(1 for l in LIBRI if l["autore"] == a["id"])
         righe.append(
             f'<a class="autore-carta" href="autori.html#{e(a["id"])}">'
-            f'<span class="foto foto-vuota" aria-hidden="true">{e(a["nome"][:1])}</span>'
+            f'{foto_autore(a)}'
             f'<span><strong>{e(a["nome"])}</strong><br><small>{n} libri sul sito</small></span></a>'
             if n else
             f'<a class="autore-carta" href="autori.html#{e(a["id"])}">'
