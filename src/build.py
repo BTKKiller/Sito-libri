@@ -97,6 +97,22 @@ def griglia(libri):
     return '<div class="griglia">' + "\n".join(scheda(l) for l in libri) + "</div>"
 
 
+def elenco_autori():
+    righe = []
+    for a in DATI["autori"]:
+        n = sum(1 for l in LIBRI if l["autore"] == a["id"])
+        righe.append(
+            f'<a class="autore-carta" href="autori.html#{e(a["id"])}">'
+            f'<span class="foto foto-vuota" aria-hidden="true">{e(a["nome"][:1])}</span>'
+            f'<span><strong>{e(a["nome"])}</strong><br><small>{n} libri sul sito</small></span></a>'
+            if n else
+            f'<a class="autore-carta" href="autori.html#{e(a["id"])}">'
+            f'<span class="foto foto-vuota" aria-hidden="true">{e(a["nome"][:1])}</span>'
+            f'<span><strong>{e(a["nome"])}</strong><br><small>Vedi i libri</small></span></a>'
+        )
+    return "".join(righe)
+
+
 def home():
     ultimi = LIBRI[-6:][::-1]
     corpo = f"""<section class="apertura">
@@ -110,6 +126,10 @@ def home():
 <section class="contenitore sezione">
   <h2>Ultimi arrivi</h2>
   {griglia(ultimi)}
+</section>
+<section class="contenitore sezione">
+  <h2>Gli autori</h2>
+  <div class="autori-elenco">{elenco_autori()}</div>
 </section>
 <section class="contenitore sezione invito">
   <h2>Scrivi anche tu?</h2>
@@ -154,7 +174,7 @@ def autori():
             else f'<div class="foto foto-vuota" aria-hidden="true">{e(a["nome"][:1])}</div>'
         )
         link = (
-            f'<p><a href="{e(a["link"])}" target="_blank" rel="noopener">Pagina autore</a></p>'
+            f'<p><a class="bottone" href="{e(a["link"])}" target="_blank" rel="noopener">Tutti i suoi libri su Amazon</a></p>'
             if a.get("link")
             else ""
         )

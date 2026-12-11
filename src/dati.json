@@ -13,27 +13,15 @@
       "nome": "Andy Brightwood",
       "bio": "Presentazione in arrivo.",
       "foto": "",
-      "link": ""
+      "link": "https://www.amazon.it/stores/Andy-Brightwood/author/B0HNHW8XXP"
     },
     {
-      "id": "giorgia",
-      "nome": "Giorgia",
+      "id": "giorgia-morey",
+      "nome": "Giorgia Morey",
       "bio": "Presentazione in arrivo.",
       "foto": "",
-      "link": ""
+      "link": "https://www.amazon.it/stores/Giorgia-Morey/author/B0HP6ZH8F8/allbooks"
     }
   ],
-  "libri": [
-    {
-      "titolo": "Libro di esempio",
-      "autore": "andy-brightwood",
-      "genere": "Bambini",
-      "descrizione": "Qui va una descrizione breve e concreta del libro: per chi è, cosa contiene, quante pagine.",
-      "copertina": "",
-      "prezzo": "",
-      "negozio": "Amazon",
-      "link": "",
-      "esempio": true
-    }
-  ]
+  "libri": []
 }

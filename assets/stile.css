@@ -105,3 +105,11 @@ h3 { font-size: 1.15rem; margin: .1em 0 .2em; }
   .libro-testo { padding: .8rem; }
   .descrizione { display: none; }
 }
+
+/* Autori in home */
+.autori-elenco { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+.autore-carta { display: flex; align-items: center; gap: 1rem; background: #fff; border: 1px solid var(--bordo); border-radius: var(--raggio); padding: 1rem; text-decoration: none; color: var(--inchiostro); }
+.autore-carta:hover { border-color: var(--verde); }
+.autore-carta .foto { width: 56px; height: 56px; font-size: 1.4rem; }
+.autore-carta small { color: var(--testo-leggero); }
+.autore-testa .bottone { margin-top: .7rem; color: #fff; }
