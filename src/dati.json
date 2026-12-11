@@ -1,7 +1,7 @@
 {
   "sito": {
     "nome": "Brightwood Libri",
-    "motto": "Ebook di autori indipendenti, scelti uno per uno.",
+    "motto": "Libri ed ebook di autori indipendenti, scelti uno per uno.",
     "dominio": "andybrightwoodapp.com",
     "dominio_attivo": true,
     "email": "",
@@ -32,7 +32,8 @@
       "copertina": "assets/copertine/il-morto-della-sagra.jpg",
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Il+morto+della+sagra+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Il+morto+della+sagra+Andy+Brightwood&i=stripbooks",
+      "formato": "Ebook e cartaceo"
     },
     {
       "titolo": "Delitto alla Vigilia",
@@ -42,7 +43,8 @@
       "copertina": "assets/copertine/delitto-alla-vigilia.jpg",
       "prezzo": "Prezzo indicativo: Kindle 2,69 €, gratis con Kindle Unlimited",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Delitto+alla+Vigilia+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Delitto+alla+Vigilia+Andy+Brightwood&i=stripbooks",
+      "formato": "Ebook e cartaceo"
     },
     {
       "titolo": "Acque ferme",
@@ -52,7 +54,8 @@
       "copertina": "assets/copertine/acque-ferme.jpg",
       "prezzo": "Prezzo indicativo: Kindle 3,99 €, gratis con Kindle Unlimited",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Acque+ferme+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Acque+ferme+Andy+Brightwood&i=stripbooks",
+      "formato": "Ebook e cartaceo"
     },
     {
       "titolo": "Ultimo giro di tombola",
@@ -62,7 +65,8 @@
       "copertina": "assets/copertine/ultimo-giro-di-tombola.jpg",
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Ultimo+giro+di+tombola+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Ultimo+giro+di+tombola+Andy+Brightwood&i=stripbooks",
+      "formato": "Ebook e cartaceo"
     },
     {
       "titolo": "Gre e la Bussola che Sussurra",
@@ -72,7 +76,8 @@
       "copertina": "assets/copertine/gre-e-la-bussola.jpg",
       "prezzo": "Prezzo indicativo: Kindle 2,99 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Gre+e+la+Bussola+che+Sussurra+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Gre+e+la+Bussola+che+Sussurra+Andy+Brightwood&i=stripbooks",
+      "formato": "Ebook e cartaceo"
     },
     {
       "titolo": "Il mio calendario dell'Avvento",
@@ -82,7 +87,8 @@
       "copertina": "assets/copertine/calendario-avvento.jpg",
       "prezzo": "Prezzo indicativo: Copertina flessibile 7,27 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Il+mio+calendario+dell%27Avvento+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Il+mio+calendario+dell%27Avvento+Andy+Brightwood&i=stripbooks",
+      "formato": "Solo cartaceo"
     },
     {
       "titolo": "Il mio libro da colorare di Natale",
@@ -92,7 +98,8 @@
       "copertina": "assets/copertine/colorare-natale.jpg",
       "prezzo": "Prezzo indicativo: Copertina flessibile 6,23 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Il+mio+libro+da+colorare+di+Natale+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Il+mio+libro+da+colorare+di+Natale+Andy+Brightwood&i=stripbooks",
+      "formato": "Solo cartaceo"
     },
     {
       "titolo": "Il mio libro di giochi di Natale",
@@ -102,7 +109,8 @@
       "copertina": "assets/copertine/giochi-di-natale.jpg",
       "prezzo": "Prezzo indicativo: Copertina flessibile 8,31 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Il+mio+libro+di+giochi+di+Natale+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Il+mio+libro+di+giochi+di+Natale+Andy+Brightwood&i=stripbooks",
+      "formato": "Solo cartaceo"
     },
     {
       "titolo": "La Grande Sfida di Natale",
@@ -112,7 +120,8 @@
       "copertina": "assets/copertine/grande-sfida-di-natale.jpg",
       "prezzo": "Prezzo indicativo: Copertina flessibile 14,63 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=La+Grande+Sfida+di+Natale+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=La+Grande+Sfida+di+Natale+Andy+Brightwood&i=stripbooks",
+      "formato": "Solo cartaceo"
     },
     {
       "titolo": "Ciak! Lo riconosci?",
@@ -122,7 +131,8 @@
       "copertina": "assets/copertine/ciak-lo-riconosci.jpg",
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Ciak%21+Lo+riconosci%3F+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Ciak%21+Lo+riconosci%3F+Andy+Brightwood&i=stripbooks",
+      "formato": "Ebook e cartaceo"
     },
     {
       "titolo": "Crucipuzzle in viaggio: Italia",
@@ -132,7 +142,8 @@
       "copertina": "assets/copertine/crucipuzzle-italia.jpg",
       "prezzo": "Prezzo indicativo: Copertina flessibile 10,93 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Crucipuzzle+in+viaggio%3A+Italia+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Crucipuzzle+in+viaggio%3A+Italia+Andy+Brightwood&i=stripbooks",
+      "formato": "Solo cartaceo"
     },
     {
       "titolo": "Il Natale di una volta",
@@ -142,7 +153,8 @@
       "copertina": "assets/copertine/natale-di-una-volta.jpg",
       "prezzo": "Prezzo indicativo: Copertina flessibile da 10,39 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Il+Natale+di+una+volta+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Il+Natale+di+una+volta+Andy+Brightwood&i=stripbooks",
+      "formato": "Solo cartaceo"
     },
     {
       "titolo": "Killer Sudoku a caratteri grandi",
@@ -152,7 +164,8 @@
       "copertina": "assets/copertine/killer-sudoku.jpg",
       "prezzo": "Prezzo indicativo: Copertina flessibile 10,39 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Killer+Sudoku+a+caratteri+grandi+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Killer+Sudoku+a+caratteri+grandi+Andy+Brightwood&i=stripbooks",
+      "formato": "Solo cartaceo"
     },
     {
       "titolo": "Delitti in Villa",
@@ -162,7 +175,8 @@
       "copertina": "assets/copertine/delitti-in-villa.jpg",
       "prezzo": "Prezzo indicativo: Copertina flessibile 9,75 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Delitti+in+Villa+Andy+Brightwood&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Delitti+in+Villa+Andy+Brightwood&i=stripbooks",
+      "formato": "Solo cartaceo"
     },
     {
       "titolo": "Il fiore di Santa Lucenza",
@@ -172,7 +186,8 @@
       "copertina": "assets/copertine/il-fiore-di-santa-lucenza.jpg",
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Il+fiore+di+Santa+Lucenza+Giorgia+Morey&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Il+fiore+di+Santa+Lucenza+Giorgia+Morey&i=stripbooks",
+      "formato": "Ebook e cartaceo"
     },
     {
       "titolo": "Una lettera per Natale",
@@ -182,7 +197,8 @@
       "copertina": "assets/copertine/una-lettera-per-natale.jpg",
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Una+lettera+per+Natale+Giorgia+Morey&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Una+lettera+per+Natale+Giorgia+Morey&i=stripbooks",
+      "formato": "Ebook e cartaceo"
     },
     {
       "titolo": "La camera sette",
@@ -192,7 +208,8 @@
       "copertina": "assets/copertine/la-camera-sette.jpg",
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=La+camera+sette+Giorgia+Morey&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=La+camera+sette+Giorgia+Morey&i=stripbooks",
+      "formato": "Ebook e cartaceo"
     },
     {
       "titolo": "Titoli di coda",
@@ -202,7 +219,8 @@
       "copertina": "assets/copertine/titoli-di-coda.jpg",
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Titoli+di+coda+Giorgia+Morey&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Titoli+di+coda+Giorgia+Morey&i=stripbooks",
+      "formato": "Ebook e cartaceo"
     },
     {
       "titolo": "La Madonna che non c'era",
@@ -212,7 +230,8 @@
       "copertina": "assets/copertine/la-madonna-che-non-cera.jpg",
       "prezzo": "Prezzo indicativo: Kindle 3,99 €, gratis con Kindle Unlimited",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=La+Madonna+che+non+c%27era+Giorgia+Morey&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=La+Madonna+che+non+c%27era+Giorgia+Morey&i=stripbooks",
+      "formato": "Ebook e cartaceo"
     },
     {
       "titolo": "Il ladro di Caravaggio",
@@ -222,7 +241,8 @@
       "copertina": "assets/copertine/il-ladro-di-caravaggio.jpg",
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Il+ladro+di+Caravaggio+Giorgia+Morey&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Il+ladro+di+Caravaggio+Giorgia+Morey&i=stripbooks",
+      "formato": "Ebook e cartaceo"
     },
     {
       "titolo": "Natale sotto Chiave",
@@ -232,7 +252,8 @@
       "copertina": "assets/copertine/natale-sotto-chiave.jpg",
       "prezzo": "Prezzo indicativo: Kindle 5,99 €, gratis con Kindle Unlimited",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Natale+sotto+Chiave+Giorgia+Morey&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Natale+sotto+Chiave+Giorgia+Morey&i=stripbooks",
+      "formato": "Ebook e cartaceo"
     },
     {
       "titolo": "La Sfida delle Risposte",
@@ -242,7 +263,8 @@
       "copertina": "assets/copertine/la-sfida-delle-risposte.jpg",
       "prezzo": "Prezzo indicativo: Copertina flessibile 13,51 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=La+Sfida+delle+Risposte+Giorgia+Morey&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=La+Sfida+delle+Risposte+Giorgia+Morey&i=stripbooks",
+      "formato": "Solo cartaceo"
     },
     {
       "titolo": "Le mie maschere degli animali",
@@ -252,7 +274,8 @@
       "copertina": "assets/copertine/maschere-degli-animali.jpg",
       "prezzo": "Prezzo indicativo: Copertina flessibile 12,19 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Le+mie+maschere+degli+animali+Giorgia+Morey&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Le+mie+maschere+degli+animali+Giorgia+Morey&i=stripbooks",
+      "formato": "Solo cartaceo"
     },
     {
       "titolo": "Le mie maschere di Carnevale",
@@ -262,7 +285,8 @@
       "copertina": "assets/copertine/maschere-di-carnevale.jpg",
       "prezzo": "Prezzo indicativo: Copertina flessibile 8,31 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Le+mie+maschere+di+Carnevale+Giorgia+Morey&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Le+mie+maschere+di+Carnevale+Giorgia+Morey&i=stripbooks",
+      "formato": "Solo cartaceo"
     },
     {
       "titolo": "Il grande libro dei giochi della Befana",
@@ -272,7 +296,8 @@
       "copertina": "assets/copertine/giochi-della-befana.jpg",
       "prezzo": "Prezzo indicativo: Copertina flessibile 10,39 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Il+grande+libro+dei+giochi+della+Befana+Giorgia+Morey&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Il+grande+libro+dei+giochi+della+Befana+Giorgia+Morey&i=stripbooks",
+      "formato": "Solo cartaceo"
     },
     {
       "titolo": "Imparo con gli animali!",
@@ -282,7 +307,8 @@
       "copertina": "assets/copertine/imparo-con-gli-animali.jpg",
       "prezzo": "Prezzo indicativo: Copertina flessibile 12,47 €",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Imparo+con+gli+animali%21+Giorgia+Morey&i=stripbooks"
+      "link": "https://www.amazon.it/s?k=Imparo+con+gli+animali%21+Giorgia+Morey&i=stripbooks",
+      "formato": "Solo cartaceo"
     }
   ]
 }

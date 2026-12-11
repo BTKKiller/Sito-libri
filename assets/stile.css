@@ -113,3 +113,4 @@ h3 { font-size: 1.15rem; margin: .1em 0 .2em; }
 .autore-carta .foto { width: 56px; height: 56px; font-size: 1.4rem; }
 .autore-carta small { color: var(--testo-leggero); }
 .autore-testa .bottone { margin-top: .7rem; color: #fff; }
+.formato { float: right; text-transform: none; letter-spacing: 0; color: var(--testo-leggero); font-weight: 500; }

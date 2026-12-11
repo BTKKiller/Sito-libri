@@ -81,7 +81,7 @@ def scheda(libro):
     return f"""<article class="libro" data-genere="{e(libro.get("genere", ""))}">
   <div class="copertina">{copertina(libro)}</div>
   <div class="libro-testo">
-    <p class="genere">{e(libro.get("genere", ""))}</p>
+    <p class="genere">{e(libro.get("genere", ""))}<span class="formato">{e(libro.get("formato", ""))}</span></p>
     <h3>{e(libro["titolo"])}</h3>
     <p class="autore">di <a href="autori.html#{e(autore["id"])}">{e(autore["nome"])}</a></p>
     <p class="descrizione">{e(libro.get("descrizione", ""))}</p>
