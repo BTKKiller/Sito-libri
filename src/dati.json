@@ -1,0 +1,39 @@
+{
+  "sito": {
+    "nome": "Brightwood Libri",
+    "motto": "Ebook di autori indipendenti, scelti uno per uno.",
+    "dominio": "andybrightwoodapp.com",
+    "dominio_attivo": false,
+    "email": "",
+    "anno": 2026
+  },
+  "autori": [
+    {
+      "id": "andy-brightwood",
+      "nome": "Andy Brightwood",
+      "bio": "Presentazione in arrivo.",
+      "foto": "",
+      "link": ""
+    },
+    {
+      "id": "giorgia",
+      "nome": "Giorgia",
+      "bio": "Presentazione in arrivo.",
+      "foto": "",
+      "link": ""
+    }
+  ],
+  "libri": [
+    {
+      "titolo": "Libro di esempio",
+      "autore": "andy-brightwood",
+      "genere": "Bambini",
+      "descrizione": "Qui va una descrizione breve e concreta del libro: per chi è, cosa contiene, quante pagine.",
+      "copertina": "",
+      "prezzo": "",
+      "negozio": "Amazon",
+      "link": "",
+      "esempio": true
+    }
+  ]
+}

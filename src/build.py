@@ -1,0 +1,215 @@
+"""Genera le pagine del sito da src/dati.json.
+
+Uso: python3 src/build.py   (dalla cartella principale del repository)
+Le pagine HTML vengono scritte nella cartella principale, che GitHub Pages pubblica.
+"""
+import html
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATI = json.loads((ROOT / "src" / "dati.json").read_text(encoding="utf-8"))
+SITO = DATI["sito"]
+AUTORI = {a["id"]: a for a in DATI["autori"]}
+LIBRI = DATI["libri"]
+
+e = html.escape
+
+MENU = [
+    ("index.html", "Home"),
+    ("catalogo.html", "Catalogo"),
+    ("autori.html", "Autori"),
+    ("chi-siamo.html", "Chi siamo"),
+]
+
+
+def pagina(file, titolo, corpo, descrizione=None):
+    nav = "".join(
+        f'<a href="{href}"{" aria-current=\"page\"" if href == file else ""}>{e(nome)}</a>'
+        for href, nome in MENU
+    )
+    titolo_completo = SITO["nome"] if file == "index.html" else f"{titolo} · {SITO['nome']}"
+    desc = descrizione or SITO["motto"]
+    return f"""<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(titolo_completo)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="stylesheet" href="assets/stile.css">
+<link rel="icon" href="assets/icona.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="testata">
+  <div class="contenitore testata-riga">
+    <a class="logo" href="index.html"><span class="logo-segno" aria-hidden="true">B</span>{e(SITO["nome"])}</a>
+    <nav class="menu" aria-label="Menu principale">{nav}</nav>
+  </div>
+</header>
+<main>
+{corpo}
+</main>
+<footer class="piede">
+  <div class="contenitore piede-riga">
+    <p>© {SITO["anno"]} {e(SITO["nome"])}. I libri si acquistano sui negozi dei rispettivi autori.</p>
+    <p><a href="chi-siamo.html">Contatti</a> · <a href="privacy.html">Privacy</a></p>
+  </div>
+</footer>
+</body>
+</html>
+"""
+
+
+def copertina(libro):
+    if libro.get("copertina"):
+        return f'<img src="{e(libro["copertina"])}" alt="Copertina di {e(libro["titolo"])}" loading="lazy">'
+    iniziali = e(libro["titolo"][:1].upper())
+    return f'<div class="copertina-vuota" aria-hidden="true"><span>{iniziali}</span></div>'
+
+
+def scheda(libro):
+    autore = AUTORI.get(libro["autore"], {"nome": libro["autore"], "id": ""})
+    prezzo = f'<p class="prezzo">{e(libro["prezzo"])}</p>' if libro.get("prezzo") else ""
+    if libro.get("link"):
+        bottone = (
+            f'<a class="bottone" href="{e(libro["link"])}" target="_blank" rel="noopener">'
+            f'Compra su {e(libro.get("negozio", "Amazon"))}</a>'
+        )
+    else:
+        bottone = '<span class="bottone bottone-spento">Presto disponibile</span>'
+    return f"""<article class="libro" data-genere="{e(libro.get("genere", ""))}">
+  <div class="copertina">{copertina(libro)}</div>
+  <div class="libro-testo">
+    <p class="genere">{e(libro.get("genere", ""))}</p>
+    <h3>{e(libro["titolo"])}</h3>
+    <p class="autore">di <a href="autori.html#{e(autore["id"])}">{e(autore["nome"])}</a></p>
+    <p class="descrizione">{e(libro.get("descrizione", ""))}</p>
+    {prezzo}
+    {bottone}
+  </div>
+</article>"""
+
+
+def griglia(libri):
+    if not libri:
+        return '<p class="vuoto">I libri arrivano a breve.</p>'
+    return '<div class="griglia">' + "\n".join(scheda(l) for l in libri) + "</div>"
+
+
+def home():
+    ultimi = LIBRI[-6:][::-1]
+    corpo = f"""<section class="apertura">
+  <div class="contenitore">
+    <p class="occhiello">Una piccola libreria online</p>
+    <h1>{e(SITO["motto"])}</h1>
+    <p class="sottotitolo">Sfoglia il catalogo e compra ogni libro direttamente dal negozio del suo autore.</p>
+    <a class="bottone bottone-grande" href="catalogo.html">Vedi il catalogo</a>
+  </div>
+</section>
+<section class="contenitore sezione">
+  <h2>Ultimi arrivi</h2>
+  {griglia(ultimi)}
+</section>
+<section class="contenitore sezione invito">
+  <h2>Scrivi anche tu?</h2>
+  <p>Se hai pubblicato un ebook e vuoi farlo conoscere, scrivici dalla pagina <a href="chi-siamo.html">Chi siamo</a>.</p>
+</section>"""
+    return pagina("index.html", "Home", corpo)
+
+
+def catalogo():
+    generi = sorted({l.get("genere", "") for l in LIBRI if l.get("genere")})
+    filtri = "".join(
+        f'<button type="button" data-filtro="{e(g)}">{e(g)}</button>' for g in generi
+    )
+    corpo = f"""<section class="contenitore sezione">
+  <h1>Catalogo</h1>
+  <div class="filtri" role="group" aria-label="Filtra per genere">
+    <button type="button" data-filtro="" aria-pressed="true">Tutti</button>{filtri}
+  </div>
+  {griglia(LIBRI)}
+</section>
+<script>
+document.querySelectorAll('.filtri button').forEach(function (b) {{
+  b.addEventListener('click', function () {{
+    var f = b.dataset.filtro;
+    document.querySelectorAll('.filtri button').forEach(function (x) {{ x.setAttribute('aria-pressed', x === b); }});
+    document.querySelectorAll('.libro').forEach(function (l) {{
+      l.hidden = f !== '' && l.dataset.genere !== f;
+    }});
+  }});
+}});
+</script>"""
+    return pagina("catalogo.html", "Catalogo", corpo, "Tutti gli ebook del sito, divisi per genere.")
+
+
+def autori():
+    blocchi = []
+    for a in DATI["autori"]:
+        suoi = [l for l in LIBRI if l["autore"] == a["id"]]
+        foto = (
+            f'<img class="foto" src="{e(a["foto"])}" alt="Foto di {e(a["nome"])}">'
+            if a.get("foto")
+            else f'<div class="foto foto-vuota" aria-hidden="true">{e(a["nome"][:1])}</div>'
+        )
+        link = (
+            f'<p><a href="{e(a["link"])}" target="_blank" rel="noopener">Pagina autore</a></p>'
+            if a.get("link")
+            else ""
+        )
+        blocchi.append(f"""<section class="autore-blocco" id="{e(a["id"])}">
+  <div class="autore-testa">{foto}<div><h2>{e(a["nome"])}</h2><p>{e(a["bio"])}</p>{link}</div></div>
+  {griglia(suoi)}
+</section>""")
+    corpo = f'<div class="contenitore sezione"><h1>Autori</h1>{"".join(blocchi)}</div>'
+    return pagina("autori.html", "Autori", corpo, "Gli autori del sito e i loro libri.")
+
+
+def chi_siamo():
+    email = SITO.get("email")
+    contatto = (
+        f'<p>Scrivici a <a href="mailto:{e(email)}">{e(email)}</a>.</p>'
+        if email
+        else "<p>L'indirizzo email per i contatti arriva a breve.</p>"
+    )
+    corpo = f"""<section class="contenitore sezione stretto">
+  <h1>Chi siamo</h1>
+  <p>{e(SITO["nome"])} è una vetrina di ebook scritti da autori indipendenti. Ogni libro rimanda al negozio del suo autore, che lo vende e lo consegna.</p>
+  <h2>Contatti</h2>
+  {contatto}
+  <h2>Sei un autore?</h2>
+  <p>Scrivici con il titolo del tuo libro e il link al negozio dove è in vendita. Leggiamo ogni proposta.</p>
+</section>"""
+    return pagina("chi-siamo.html", "Chi siamo", corpo)
+
+
+def privacy():
+    corpo = f"""<section class="contenitore sezione stretto">
+  <h1>Privacy</h1>
+  <p>Questo sito non usa cookie, non raccoglie dati personali e non contiene strumenti di statistica o pubblicità.</p>
+  <p>Il sito è ospitato da GitHub Pages, che può registrare dati tecnici delle visite, come l'indirizzo IP, per motivi di sicurezza.</p>
+  <p>Quando premi un pulsante di acquisto vai sul sito del negozio (per esempio Amazon), che ha una sua informativa privacy.</p>
+  <p>Per domande scrivi dalla pagina <a href="chi-siamo.html">Chi siamo</a>.</p>
+</section>"""
+    return pagina("privacy.html", "Privacy", corpo)
+
+
+def main():
+    for nome, fn in [
+        ("index.html", home),
+        ("catalogo.html", catalogo),
+        ("autori.html", autori),
+        ("chi-siamo.html", chi_siamo),
+        ("privacy.html", privacy),
+    ]:
+        (ROOT / nome).write_text(fn(), encoding="utf-8")
+    # Il file CNAME collega il dominio: si attiva solo dopo aver impostato i DNS su Hostinger.
+    if SITO.get("dominio_attivo"):
+        (ROOT / "CNAME").write_text(SITO["dominio"] + "\n", encoding="utf-8")
+    (ROOT / ".nojekyll").write_text("", encoding="utf-8")
+    print("Pagine generate.")
+
+
+if __name__ == "__main__":
+    main()
