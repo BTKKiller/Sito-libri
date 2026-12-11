@@ -24,6 +24,21 @@ MENU = [
 ]
 
 
+def statistiche():
+    codice = SITO.get("goatcounter")
+    if not codice:
+        return ""
+    return (f'<script data-goatcounter="https://{e(codice)}.goatcounter.com/count" '
+            'async src="//gc.zgo.at/count.js"></script>')
+
+
+def evento(prefisso, testo):
+    slug = "".join(c if c.isalnum() else "-" for c in testo.lower()).strip("-")
+    while "--" in slug:
+        slug = slug.replace("--", "-")
+    return f"{prefisso}-{slug}"
+
+
 def pagina(file, titolo, corpo, descrizione=None):
     nav = "".join(
         f'<a href="{href}"{" aria-current=\"page\"" if href == file else ""}>{e(nome)}</a>'
@@ -40,6 +55,7 @@ def pagina(file, titolo, corpo, descrizione=None):
 <meta name="description" content="{e(desc)}">
 <link rel="stylesheet" href="assets/stile.css">
 <link rel="icon" href="assets/icona.svg" type="image/svg+xml">
+{statistiche()}
 </head>
 <body>
 <header class="testata">
@@ -74,7 +90,9 @@ def scheda(libro):
     prezzo = f'<p class="prezzo">{e(libro["prezzo"])}</p>' if libro.get("prezzo") else ""
     if libro.get("link"):
         bottone = (
-            f'<a class="bottone" href="{e(libro["link"])}" target="_blank" rel="noopener">'
+            f'<a class="bottone" href="{e(libro["link"])}" target="_blank" rel="noopener" '
+            f'data-goatcounter-click="{e(evento("compra", libro["titolo"]))}" '
+            f'data-goatcounter-title="Compra: {e(libro["titolo"])}">'
             f'Compra su {e(libro.get("negozio", "Amazon"))}</a>'
         )
     else:
@@ -183,7 +201,7 @@ def autori():
             else f'<div class="foto foto-vuota" aria-hidden="true">{e(a["nome"][:1])}</div>'
         )
         link = (
-            f'<p><a class="bottone" href="{e(a["link"])}" target="_blank" rel="noopener">Tutti i suoi libri su Amazon</a></p>'
+            f'<p><a class="bottone" href="{e(a["link"])}" target="_blank" rel="noopener" data-goatcounter-click="{e(evento("autore", a["nome"]))}" data-goatcounter-title="Pagina Amazon: {e(a["nome"])}">Tutti i suoi libri su Amazon</a></p>'
             if a.get("link")
             else ""
         )
@@ -247,10 +265,18 @@ def pubblica():
     return pagina("pubblica.html", "Pubblica con noi", corpo, "Sei un autore indipendente? Mostra gratis i tuoi libri su questo sito.")
 
 
+def privacy_statistiche():
+    if SITO.get("goatcounter"):
+        return ("<p>Questo sito non usa cookie e non contiene pubblicità. Per contare le visite e i clic sui pulsanti di acquisto "
+                "usa <a href=\"https://www.goatcounter.com\" target=\"_blank\" rel=\"noopener\">GoatCounter</a>, "
+                "che non usa cookie e non salva dati personali: vediamo solo numeri complessivi, come le pagine più visitate.</p>")
+    return "<p>Questo sito non usa cookie, non raccoglie dati personali e non contiene strumenti di statistica o pubblicità.</p>"
+
+
 def privacy():
     corpo = f"""<section class="contenitore sezione stretto">
   <h1>Privacy</h1>
-  <p>Questo sito non usa cookie, non raccoglie dati personali e non contiene strumenti di statistica o pubblicità.</p>
+  {privacy_statistiche()}
   <p>Il sito è ospitato da GitHub Pages, che può registrare dati tecnici delle visite, come l'indirizzo IP, per motivi di sicurezza.</p>
   <p>Quando premi un pulsante di acquisto vai sul sito del negozio (per esempio Amazon), che ha una sua informativa privacy.</p>
   <p>Per domande scrivi dalla pagina <a href="chi-siamo.html">Chi siamo</a>.</p>
