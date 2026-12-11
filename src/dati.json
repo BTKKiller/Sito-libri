@@ -21,6 +21,13 @@
       "bio": "Scrive storie d'amore che profumano di mare, di limoni e di estati che non si dimenticano. Con la serie Le estati di Santa Lucenza porta i lettori su un'isola mediterranea dove il tempo rallenta e ogni estate può cambiare una vita. Tutto comincia con La camera sette, e con Una lettera per Natale Santa Lucenza si accende anche d'inverno. Nella serie Opere rubate scrive romance thriller. Per i lettori più piccoli crea anche libri di giochi pieni di colori, da fare insieme in famiglia.",
       "foto": "assets/giorgia-morey.jpg",
       "link": "https://www.amazon.it/stores/Giorgia-Morey/author/B0HP6ZH8F8/allbooks"
+    },
+    {
+      "id": "teo-avventi",
+      "nome": "Teo Avventi",
+      "foto": "assets/teo-avventi.jpg",
+      "link": "",
+      "bio": "Vive nella Bassa mantovana, tra campi, argini e canali di bonifica, dove d'inverno la nebbia cancella i campanili e d'estate il Po si abbassa fino a mostrare quello che nasconde. Scrive avventure e misteri per ragazzi dai 12 anni: storie di amicizia, di famiglie che si perdono e si ritrovano, di paesi che hanno qualcosa da dimenticare. Codice Nebbia è la sua prima serie, ambientata a Malcanto, un paese inventato sulle rive del Po."
     }
   ],
   "libri": [
@@ -309,6 +316,39 @@
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/09nDjqSr",
       "formato": "Solo cartaceo"
+    },
+    {
+      "titolo": "Codice Nebbia: Il paese che dimentica",
+      "autore": "teo-avventi",
+      "genere": "Ragazzi",
+      "descrizione": "Primo libro della serie Codice Nebbia, un mistero per ragazzi dai 12 anni ambientato a Malcanto, sulle rive del Po.",
+      "copertina": "assets/copertine/codice-nebbia.jpg",
+      "prezzo": "",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Codice+Nebbia%3A+Il+paese+che+dimentica+Teo+Avventi&i=stripbooks"
+    },
+    {
+      "titolo": "Manu, il muro di Borgo Gelsomino",
+      "autore": "teo-avventi",
+      "genere": "Ragazzi",
+      "descrizione": "Libro 1: una storia di calcio a Borgo Gelsomino.",
+      "copertina": "assets/copertine/manu-il-muro.jpg",
+      "prezzo": "",
+      "formato": "",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Manu%2C+il+muro+di+Borgo+Gelsomino+Teo+Avventi&i=stripbooks"
+    },
+    {
+      "titolo": "Nico e il provino dei Falchi",
+      "autore": "teo-avventi",
+      "genere": "Ragazzi",
+      "descrizione": "Libro 1 della serie Nico, cuore di centrocampo.",
+      "copertina": "assets/copertine/nico-provino-falchi.jpg",
+      "prezzo": "",
+      "formato": "",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Nico+e+il+provino+dei+Falchi+Teo+Avventi&i=stripbooks"
     }
   ]
 }
