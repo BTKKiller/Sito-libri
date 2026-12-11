@@ -19,6 +19,7 @@ MENU = [
     ("index.html", "Home"),
     ("catalogo.html", "Catalogo"),
     ("autori.html", "Autori"),
+    ("pubblica.html", "Pubblica con noi"),
     ("chi-siamo.html", "Chi siamo"),
 ]
 
@@ -141,7 +142,7 @@ def home():
 </section>
 <section class="contenitore sezione invito">
   <h2>Scrivi anche tu?</h2>
-  <p>Se hai pubblicato un ebook e vuoi farlo conoscere, scrivici dalla pagina <a href="chi-siamo.html">Chi siamo</a>.</p>
+  <p>Se hai pubblicato un ebook e vuoi farlo conoscere, guarda come <a href="pubblica.html">pubblicare con noi</a>. È gratis.</p>
 </section>"""
     return pagina("index.html", "Home", corpo)
 
@@ -207,9 +208,43 @@ def chi_siamo():
   <h2>Contatti</h2>
   {contatto}
   <h2>Sei un autore?</h2>
-  <p>Scrivici con il titolo del tuo libro e il link al negozio dove è in vendita. Leggiamo ogni proposta.</p>
+  <p>Puoi mostrare gratis i tuoi libri sul sito: trovi tutto nella pagina <a href="pubblica.html">Pubblica con noi</a>.</p>
 </section>"""
     return pagina("chi-siamo.html", "Chi siamo", corpo)
+
+
+def pubblica():
+    email = SITO.get("email", "")
+    oggetto = "Proposta libro per " + SITO["nome"]
+    mailto = f"mailto:{email}?subject=" + oggetto.replace(" ", "%20")
+    corpo = f"""<section class="contenitore sezione stretto">
+  <h1>Pubblica con noi</h1>
+  <p class="sottotitolo">Hai scritto un libro e lo vendi su Amazon? Possiamo mostrarlo qui, accanto ai nostri. È gratis.</p>
+  <h2>Come funziona</h2>
+  <ol class="passi">
+    <li>Ci scrivi a <a href="{e(mailto)}">{e(email)}</a>.</li>
+    <li>Leggiamo la proposta e ti rispondiamo.</li>
+    <li>Se il libro va bene per il sito, creiamo la tua pagina autore e la scheda del libro.</li>
+    <li>Il pulsante "Compra" porta al tuo negozio: le vendite e i guadagni restano tutti tuoi.</li>
+  </ol>
+  <h2>Cosa mandarci</h2>
+  <ul>
+    <li>Il link Amazon (o di un altro negozio) di ogni libro.</li>
+    <li>La copertina in buona qualità.</li>
+    <li>Due o tre righe di descrizione per ogni libro.</li>
+    <li>Una breve presentazione di te e, se vuoi, una foto o un logo.</li>
+  </ul>
+  <h2>Le regole</h2>
+  <ul>
+    <li>Il libro deve essere tuo e già in vendita.</li>
+    <li>Scegliamo i libri da mostrare, per tenere il sito adatto a tutti.</li>
+    <li>Puoi chiedere di togliere i tuoi libri in qualsiasi momento.</li>
+    <li>In cambio ti chiediamo solo di condividere il sito con i tuoi lettori.</li>
+  </ul>
+  <p><a class="bottone bottone-grande" href="{e(mailto)}">Scrivici la tua proposta</a></p>
+  <p class="nota">Se il pulsante non apre la posta, scrivi a {e(email)}.</p>
+</section>"""
+    return pagina("pubblica.html", "Pubblica con noi", corpo, "Sei un autore indipendente? Mostra gratis i tuoi libri su questo sito.")
 
 
 def privacy():
@@ -230,6 +265,7 @@ def main():
         ("autori.html", autori),
         ("chi-siamo.html", chi_siamo),
         ("privacy.html", privacy),
+        ("pubblica.html", pubblica),
     ]:
         (ROOT / nome).write_text(fn(), encoding="utf-8")
     # Il file CNAME collega il dominio: si attiva solo dopo aver impostato i DNS su Hostinger.

@@ -114,3 +114,6 @@ h3 { font-size: 1.15rem; margin: .1em 0 .2em; }
 .autore-carta small { color: var(--testo-leggero); }
 .autore-testa .bottone { margin-top: .7rem; color: #fff; }
 .formato { float: right; text-transform: none; letter-spacing: 0; color: var(--testo-leggero); font-weight: 500; }
+.passi { padding-left: 1.2rem; }
+.passi li, .stretto ul li { margin-bottom: .4rem; }
+.nota { font-size: .88rem; color: var(--testo-leggero); }
