@@ -163,6 +163,126 @@
       "prezzo": "Prezzo indicativo: Copertina flessibile 9,75 €",
       "negozio": "Amazon",
       "link": "https://www.amazon.it/s?k=Delitti+in+Villa+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "Il fiore di Santa Lucenza",
+      "autore": "giorgia-morey",
+      "genere": "Romanzi",
+      "descrizione": "Un romanzo estivo. Secondo libro della serie Le estati di Santa Lucenza.",
+      "copertina": "assets/copertine/il-fiore-di-santa-lucenza.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Il+fiore+di+Santa+Lucenza+Giorgia+Morey&i=stripbooks"
+    },
+    {
+      "titolo": "Una lettera per Natale",
+      "autore": "giorgia-morey",
+      "genere": "Romanzi",
+      "descrizione": "Un racconto di Natale ambientato a Santa Lucenza.",
+      "copertina": "assets/copertine/una-lettera-per-natale.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Una+lettera+per+Natale+Giorgia+Morey&i=stripbooks"
+    },
+    {
+      "titolo": "La camera sette",
+      "autore": "giorgia-morey",
+      "genere": "Romanzi",
+      "descrizione": "Un romanzo estivo su un'isola che non si vende. Primo libro della serie Le estati di Santa Lucenza.",
+      "copertina": "assets/copertine/la-camera-sette.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=La+camera+sette+Giorgia+Morey&i=stripbooks"
+    },
+    {
+      "titolo": "Titoli di coda",
+      "autore": "giorgia-morey",
+      "genere": "Romanzi",
+      "descrizione": "Una ragazza, cinque anni e una storia da ricominciare.",
+      "copertina": "assets/copertine/titoli-di-coda.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Titoli+di+coda+Giorgia+Morey&i=stripbooks"
+    },
+    {
+      "titolo": "La Madonna che non c'era",
+      "autore": "giorgia-morey",
+      "genere": "Romanzi",
+      "descrizione": "Un romance thriller. Primo libro della serie Opere rubate.",
+      "copertina": "assets/copertine/la-madonna-che-non-cera.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 3,99 €, gratis con Kindle Unlimited",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=La+Madonna+che+non+c%27era+Giorgia+Morey&i=stripbooks"
+    },
+    {
+      "titolo": "Il ladro di Caravaggio",
+      "autore": "giorgia-morey",
+      "genere": "Romanzi",
+      "descrizione": "Un romance thriller: due quadri identici, uno solo è vero. Secondo libro della serie Opere rubate.",
+      "copertina": "assets/copertine/il-ladro-di-caravaggio.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Il+ladro+di+Caravaggio+Giorgia+Morey&i=stripbooks"
+    },
+    {
+      "titolo": "Natale sotto Chiave",
+      "autore": "giorgia-morey",
+      "genere": "Giochi ed enigmistica",
+      "descrizione": "3 escape room natalizie da leggere e giocare.",
+      "copertina": "assets/copertine/natale-sotto-chiave.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 5,99 €, gratis con Kindle Unlimited",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Natale+sotto+Chiave+Giorgia+Morey&i=stripbooks"
+    },
+    {
+      "titolo": "La Sfida delle Risposte",
+      "autore": "giorgia-morey",
+      "genere": "Giochi ed enigmistica",
+      "descrizione": "200 domande per indovinare le risposte più comuni e sfidare amici e familiari.",
+      "copertina": "assets/copertine/la-sfida-delle-risposte.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile 13,51 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=La+Sfida+delle+Risposte+Giorgia+Morey&i=stripbooks"
+    },
+    {
+      "titolo": "Le mie maschere degli animali",
+      "autore": "giorgia-morey",
+      "genere": "Bambini",
+      "descrizione": "40 maschere da colorare, ritagliare e indossare.",
+      "copertina": "assets/copertine/maschere-degli-animali.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile 12,19 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Le+mie+maschere+degli+animali+Giorgia+Morey&i=stripbooks"
+    },
+    {
+      "titolo": "Le mie maschere di Carnevale",
+      "autore": "giorgia-morey",
+      "genere": "Bambini",
+      "descrizione": "24 maschere da colorare e ritagliare, con esempi colorati. Dagli 8 anni.",
+      "copertina": "assets/copertine/maschere-di-carnevale.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile 8,31 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Le+mie+maschere+di+Carnevale+Giorgia+Morey&i=stripbooks"
+    },
+    {
+      "titolo": "Il grande libro dei giochi della Befana",
+      "autore": "giorgia-morey",
+      "genere": "Bambini",
+      "descrizione": "Labirinti, crucipuzzle, codici segreti, sudoku e indovinelli per bambini dai 6 ai 9 anni.",
+      "copertina": "assets/copertine/giochi-della-befana.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile 10,39 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Il+grande+libro+dei+giochi+della+Befana+Giorgia+Morey&i=stripbooks"
+    },
+    {
+      "titolo": "Imparo con gli animali!",
+      "autore": "giorgia-morey",
+      "genere": "Bambini",
+      "descrizione": "100 missioni educative per bambini dai 4 ai 6 anni: pregrafismo, logica, numeri e colori.",
+      "copertina": "assets/copertine/imparo-con-gli-animali.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile 12,47 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Imparo+con+gli+animali%21+Giorgia+Morey&i=stripbooks"
     }
   ]
 }

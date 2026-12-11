@@ -114,7 +114,9 @@ def elenco_autori():
 
 
 def home():
-    ultimi = LIBRI[-6:][::-1]
+    # In home: i primi libri di ogni autore, alternati
+    per_autore = [[l for l in LIBRI if l["autore"] == a["id"]] for a in DATI["autori"]]
+    ultimi = [l for gruppo in zip(*per_autore) for l in gruppo][:8]
     corpo = f"""<section class="apertura">
   <div class="contenitore">
     <p class="occhiello">Una piccola libreria online</p>
@@ -124,7 +126,7 @@ def home():
   </div>
 </section>
 <section class="contenitore sezione">
-  <h2>Ultimi arrivi</h2>
+  <h2>In vetrina</h2>
   {griglia(ultimi)}
 </section>
 <section class="contenitore sezione">
