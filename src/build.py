@@ -18,6 +18,7 @@ e = html.escape
 MENU = [
     ("index.html", "Home"),
     ("catalogo.html", "Catalogo"),
+    ("novita.html", "Novità"),
     ("autori.html", "Autori"),
     ("pubblica.html", "Pubblica con noi"),
     ("chi-siamo.html", "Chi siamo"),
@@ -83,6 +84,17 @@ def copertina(libro):
         return f'<img src="{e(libro["copertina"])}" alt="Copertina di {e(libro["titolo"])}" loading="lazy">'
     iniziali = e(libro["titolo"][:1].upper())
     return f'<div class="copertina-vuota" aria-hidden="true"><span>{iniziali}</span></div>'
+
+
+def scheda_bottone(libro):
+    if libro.get("link"):
+        return (
+            f'<a class="bottone" href="{e(libro["link"])}" target="_blank" rel="noopener" '
+            f'data-goatcounter-click="{e(evento("compra", libro["titolo"]))}" '
+            f'data-goatcounter-title="Compra: {e(libro["titolo"])}">'
+            f'Compra su {e(libro.get("negozio", "Amazon"))}</a>'
+        )
+    return '<span class="bottone bottone-spento">Presto disponibile</span>'
 
 
 def scheda(libro):
@@ -231,6 +243,40 @@ def chi_siamo():
     return pagina("chi-siamo.html", "Chi siamo", corpo)
 
 
+def novita():
+    nov = DATI.get("novita", {})
+    per_titolo = {l["titolo"]: l for l in LIBRI}
+    sezioni = []
+    uscite = [per_titolo[t] for t in nov.get("uscite", []) if t in per_titolo]
+    if uscite:
+        sezioni.append(f'<section class="contenitore sezione"><h2>Ultime uscite</h2>{griglia(uscite)}</section>')
+    cons = nov.get("consiglio", {})
+    libro = per_titolo.get(cons.get("titolo", ""))
+    if libro:
+        sezioni.append(f"""<section class="contenitore sezione">
+  <div class="consiglio">
+    <div class="copertina">{copertina(libro)}</div>
+    <div>
+      <p class="occhiello">Il consiglio del mese</p>
+      <h2>{e(libro["titolo"])}</h2>
+      <p class="autore">di {e(AUTORI[libro["autore"]]["nome"])}</p>
+      <p>{e(cons.get("testo") or libro.get("descrizione", ""))}</p>
+      {scheda_bottone(libro)}
+    </div>
+  </div>
+</section>""")
+    spec = nov.get("speciale", {})
+    speciali = [per_titolo[t] for t in spec.get("libri", []) if t in per_titolo]
+    if speciali:
+        sezioni.append(f'<section class="contenitore sezione"><h2>{e(spec.get("titolo", ""))}</h2>{griglia(speciali)}</section>')
+    corpo = f"""<section class="contenitore sezione" style="padding-bottom:0">
+  <h1>Novità</h1>
+  <p class="sottotitolo">I libri appena usciti, il consiglio del mese e le letture di stagione.</p>
+</section>
+{"".join(sezioni)}"""
+    return pagina("novita.html", "Novità", corpo, "Le ultime uscite e il consiglio del mese.")
+
+
 def pubblica():
     email = SITO.get("email", "")
     oggetto = "Proposta libro per " + SITO["nome"]
@@ -292,6 +338,7 @@ def main():
         ("chi-siamo.html", chi_siamo),
         ("privacy.html", privacy),
         ("pubblica.html", pubblica),
+        ("novita.html", novita),
     ]:
         (ROOT / nome).write_text(fn(), encoding="utf-8")
     # Il file CNAME collega il dominio: si attiva solo dopo aver impostato i DNS su Hostinger.

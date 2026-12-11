@@ -117,3 +117,9 @@ h3 { font-size: 1.15rem; margin: .1em 0 .2em; }
 .passi { padding-left: 1.2rem; }
 .passi li, .stretto ul li { margin-bottom: .4rem; }
 .nota { font-size: .88rem; color: var(--testo-leggero); }
+
+/* Consiglio del mese */
+.consiglio { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 2rem; align-items: center; background: #fff; border: 1px solid var(--bordo); border-radius: var(--raggio); padding: 1.5rem; }
+.consiglio .copertina { border-radius: 6px; overflow: hidden; }
+.consiglio h2 { margin: 0 0 .2rem; font-size: 1.9rem; }
+@media (max-width: 640px) { .consiglio { grid-template-columns: 1fr; } .consiglio .copertina { max-width: 220px; } }

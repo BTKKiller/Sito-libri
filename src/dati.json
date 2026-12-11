@@ -351,5 +351,26 @@
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/07FysRfx"
     }
-  ]
+  ],
+  "novita": {
+    "uscite": [],
+    "consiglio": {
+      "titolo": "",
+      "testo": ""
+    },
+    "speciale": {
+      "titolo": "Da leggere e giocare a Natale",
+      "libri": [
+        "Delitto alla Vigilia",
+        "Una lettera per Natale",
+        "Natale sotto Chiave",
+        "La Grande Sfida di Natale",
+        "Il mio calendario dell'Avvento",
+        "Il mio libro di giochi di Natale",
+        "Il mio libro da colorare di Natale",
+        "Il Natale di una volta",
+        "Il grande libro dei giochi della Befana"
+      ]
+    }
+  }
 }
