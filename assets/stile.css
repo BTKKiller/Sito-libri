@@ -123,3 +123,7 @@ h3 { font-size: 1.15rem; margin: .1em 0 .2em; }
 .consiglio .copertina { border-radius: 6px; overflow: hidden; }
 .consiglio h2 { margin: 0 0 .2rem; font-size: 1.9rem; }
 @media (max-width: 640px) { .consiglio { grid-template-columns: 1fr; } .consiglio .copertina { max-width: 220px; } }
+.app-foto { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; align-items: start; }
+.app-foto figure { margin: 0; }
+.app-foto img { width: 100%; height: auto; border-radius: 14px; border: 1px solid #e4ddd0; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+.app-foto figcaption { font-size: .85rem; color: var(--testo-leggero); text-align: center; margin-top: .4rem; }

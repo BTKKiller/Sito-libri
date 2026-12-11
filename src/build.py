@@ -20,6 +20,7 @@ MENU = [
     ("catalogo.html", "Catalogo"),
     ("novita.html", "Novità"),
     ("autori.html", "Autori"),
+    ("app.html", "La nostra app"),
     ("pubblica.html", "Pubblica con noi"),
     ("chi-siamo.html", "Chi siamo"),
 ]
@@ -311,6 +312,59 @@ def pubblica():
     return pagina("pubblica.html", "Pubblica con noi", corpo, "Sei un autore indipendente? Mostra gratis i tuoi libri su questo sito.")
 
 
+def app():
+    email = SITO.get("email", "")
+    mailto = f"mailto:{email}?subject=" + "Voglio fare il tester di Scaffali di Casa".replace(" ", "%20") + "&body=" + "Ciao, vorrei provare l'app. Il mio indirizzo Gmail è: ".replace(" ", "%20")
+    foto = "".join(
+        f'<figure><img src="assets/app/{n}.jpg" alt="{e(d)}" loading="lazy"><figcaption>{e(d)}</figcaption></figure>'
+        for n, d in [
+            ("scaffale", "I libri sugli scaffali"),
+            ("copertine", "La vista con le copertine"),
+            ("lettore", "Il lettore di ePub e PDF"),
+            ("scheda", "La scheda per aggiungere un libro"),
+        ]
+    )
+    corpo = f"""<section class="contenitore sezione stretto">
+  <h1>Scaffali di Casa</h1>
+  <p class="sottotitolo">La nostra app Android per tenere in ordine i libri di casa. È gratis.</p>
+  <ul>
+    <li>Metti i libri su scaffali virtuali e guardali come dorsi su una mensola o come copertine.</li>
+    <li>Segna a che punto sei: da leggere, in lettura, letto.</li>
+    <li>Raggruppa i libri di una serie e tieni il numero di ogni volume.</li>
+    <li>Leggi gli ebook in formato ePub o PDF direttamente nell'app.</li>
+    <li>Per un libro di carta basta la foto della copertina.</li>
+    <li>Fino a tre scaffali, uno per ogni persona di casa, con i nomi che scegli tu.</li>
+  </ul>
+  <p><a class="bottone bottone-grande" href="app/ScaffaliDiCasa.apk" download data-goatcounter-click="scarica-app" data-goatcounter-title="Download APK Scaffali di Casa">Scarica l'APK (1,7 MB)</a></p>
+  <p class="nota">Solo per Android. L'app non è ancora sul Play Store, per questo si installa dal file.</p>
+</section>
+<section class="contenitore sezione">
+  <div class="app-foto">{foto}</div>
+</section>
+<section class="contenitore sezione stretto">
+  <h2>Come installarla</h2>
+  <ol class="passi">
+    <li>Apri questa pagina dal telefono Android e tocca "Scarica l'APK".</li>
+    <li>Se il browser avvisa che il file può essere dannoso, tocca "Scarica comunque".</li>
+    <li>A download finito, tocca la notifica o apri il file dalla cartella Download.</li>
+    <li>Il telefono chiede il permesso di installare app da questa fonte: tocca "Impostazioni", attiva "Consenti da questa fonte" e torna indietro.</li>
+    <li>Tocca "Installa". Se compare Play Protect, scegli "Installa comunque".</li>
+    <li>Trovi l'app "Scaffali di Casa" tra le altre app del telefono.</li>
+  </ol>
+  <p class="nota">Le voci possono cambiare un po' da un telefono all'altro. Dopo l'installazione puoi togliere il permesso dalle impostazioni del browser.</p>
+  <h2>Diventa tester</h2>
+  <p>Vogliamo pubblicare l'app sul Play Store. Per farlo Google chiede che almeno 12 persone la provino per 14 giorni. Se ci aiuti, ti aggiungiamo alla prova e ricevi l'app e i suoi aggiornamenti direttamente dal Play Store.</p>
+  <ol class="passi">
+    <li>Mandaci il tuo indirizzo Gmail, quello che usi sul telefono.</li>
+    <li>Ti rispondiamo con il link per entrare nella prova.</li>
+    <li>Installi l'app dal Play Store e la tieni sul telefono per almeno 14 giorni.</li>
+  </ol>
+  <p><a class="bottone bottone-grande" href="{e(mailto)}" data-goatcounter-click="tester-app" data-goatcounter-title="Richiesta tester">Voglio fare il tester</a></p>
+  <p class="nota">Se il pulsante non apre la posta, scrivi a {e(email)} con oggetto "Tester Scaffali di Casa".</p>
+</section>"""
+    return pagina("app.html", "La nostra app", corpo, "Scaffali di Casa, l'app Android gratis per catalogare i libri di casa e leggere ePub e PDF.")
+
+
 def privacy_statistiche():
     if SITO.get("goatcounter"):
         return ("<p>Questo sito non usa cookie e non contiene pubblicità. Per contare le visite e i clic sui pulsanti di acquisto "
@@ -339,6 +393,7 @@ def main():
         ("privacy.html", privacy),
         ("pubblica.html", pubblica),
         ("novita.html", novita),
+        ("app.html", app),
     ]:
         (ROOT / nome).write_text(fn(), encoding="utf-8")
     # Il file CNAME collega il dominio: si attiva solo dopo aver impostato i DNS su Hostinger.
