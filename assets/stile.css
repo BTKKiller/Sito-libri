@@ -61,8 +61,8 @@ h3 { font-size: 1.15rem; margin: .1em 0 .2em; }
 .libro { background: #fff; border: 1px solid var(--bordo); border-radius: var(--raggio); overflow: hidden; display: flex; flex-direction: column; transition: transform .15s, box-shadow .15s; }
 .libro:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(31, 42, 36, .08); }
 .libro[hidden] { display: none; }
-.copertina { aspect-ratio: 2 / 3; background: var(--carta-scura); }
-.copertina img { width: 100%; height: 100%; object-fit: cover; }
+.copertina { aspect-ratio: 3 / 4; background: var(--carta-scura); }
+.copertina img { width: 100%; height: 100%; object-fit: contain; }
 .copertina-vuota { width: 100%; height: 100%; display: grid; place-items: center; background: linear-gradient(135deg, var(--verde), var(--verde-scuro)); }
 .copertina-vuota span { font-family: var(--serif); font-size: 4rem; color: rgba(250, 246, 239, .85); }
 .libro-testo { padding: 1rem 1.1rem 1.3rem; display: flex; flex-direction: column; gap: .2rem; flex: 1; }

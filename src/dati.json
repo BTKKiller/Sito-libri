@@ -23,5 +23,146 @@
       "link": "https://www.amazon.it/stores/Giorgia-Morey/author/B0HP6ZH8F8/allbooks"
     }
   ],
-  "libri": []
+  "libri": [
+    {
+      "titolo": "Il morto della sagra",
+      "autore": "andy-brightwood",
+      "genere": "Gialli",
+      "descrizione": "Un giallo cozy. Primo libro della serie I gialli di Libri & Nebbia.",
+      "copertina": "assets/copertine/il-morto-della-sagra.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Il+morto+della+sagra+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "Delitto alla Vigilia",
+      "autore": "andy-brightwood",
+      "genere": "Gialli",
+      "descrizione": "Un Natale dell'ispettore Fenzi: un giallo da leggere nei giorni delle feste.",
+      "copertina": "assets/copertine/delitto-alla-vigilia.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,69 €, gratis con Kindle Unlimited",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Delitto+alla+Vigilia+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "Acque ferme",
+      "autore": "andy-brightwood",
+      "genere": "Gialli",
+      "descrizione": "Un caso dell'ispettore Fenzi. Primo libro della serie Le indagini dell'ispettore Fenzi.",
+      "copertina": "assets/copertine/acque-ferme.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 3,99 €, gratis con Kindle Unlimited",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Acque+ferme+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "Ultimo giro di tombola",
+      "autore": "andy-brightwood",
+      "genere": "Gialli",
+      "descrizione": "Un giallo da risolvere: 19 enigmi per smascherare l'assassino. Primo caso di Ines Gualtieri.",
+      "copertina": "assets/copertine/ultimo-giro-di-tombola.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Ultimo+giro+di+tombola+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "Gre e la Bussola che Sussurra",
+      "autore": "andy-brightwood",
+      "genere": "Ragazzi",
+      "descrizione": "Primo libro della serie Le Avventure di Gre, un fantasy per ragazzi.",
+      "copertina": "assets/copertine/gre-e-la-bussola.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,99 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Gre+e+la+Bussola+che+Sussurra+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "Il mio calendario dell'Avvento",
+      "autore": "andy-brightwood",
+      "genere": "Bambini",
+      "descrizione": "24 giorni di giochi e piccole missioni per bambini dai 5 agli 8 anni: labirinti, disegni da colorare, sudoku e altro.",
+      "copertina": "assets/copertine/calendario-avvento.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile 7,27 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Il+mio+calendario+dell%27Avvento+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "Il mio libro da colorare di Natale",
+      "autore": "andy-brightwood",
+      "genere": "Bambini",
+      "descrizione": "30 disegni grandi e semplici per bambini dai 4 ai 6 anni.",
+      "copertina": "assets/copertine/colorare-natale.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile 6,23 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Il+mio+libro+da+colorare+di+Natale+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "Il mio libro di giochi di Natale",
+      "autore": "andy-brightwood",
+      "genere": "Bambini",
+      "descrizione": "70 giochi per bambini dai 6 ai 9 anni: labirinti, cerca parole, sudoku, unisci i puntini e altro.",
+      "copertina": "assets/copertine/giochi-di-natale.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile 8,31 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Il+mio+libro+di+giochi+di+Natale+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "La Grande Sfida di Natale",
+      "autore": "andy-brightwood",
+      "genere": "Giochi ed enigmistica",
+      "descrizione": "500 domande, quiz e sfide a squadre per tutta la famiglia.",
+      "copertina": "assets/copertine/grande-sfida-di-natale.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile 14,63 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=La+Grande+Sfida+di+Natale+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "Ciak! Lo riconosci?",
+      "autore": "andy-brightwood",
+      "genere": "Giochi ed enigmistica",
+      "descrizione": "300 sfide cinematografiche: tre indizi per riconoscere ogni film.",
+      "copertina": "assets/copertine/ciak-lo-riconosci.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,99 €, gratis con Kindle Unlimited",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Ciak%21+Lo+riconosci%3F+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "Crucipuzzle in viaggio: Italia",
+      "autore": "andy-brightwood",
+      "genere": "Giochi ed enigmistica",
+      "descrizione": "100 crucipuzzle a caratteri grandi tra città, borghi, laghi e isole d'Italia, con soluzioni.",
+      "copertina": "assets/copertine/crucipuzzle-italia.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile 10,93 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Crucipuzzle+in+viaggio%3A+Italia+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "Il Natale di una volta",
+      "autore": "andy-brightwood",
+      "genere": "Giochi ed enigmistica",
+      "descrizione": "100 crucipuzzle a caratteri grandi a tema Natale.",
+      "copertina": "assets/copertine/natale-di-una-volta.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile da 10,39 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Il+Natale+di+una+volta+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "Killer Sudoku a caratteri grandi",
+      "autore": "andy-brightwood",
+      "genere": "Giochi ed enigmistica",
+      "descrizione": "100 schemi di killer sudoku in tre livelli, uno per pagina, con le soluzioni in fondo.",
+      "copertina": "assets/copertine/killer-sudoku.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile 10,39 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Killer+Sudoku+a+caratteri+grandi+Andy+Brightwood&i=stripbooks"
+    },
+    {
+      "titolo": "Delitti in Villa",
+      "autore": "andy-brightwood",
+      "genere": "Giochi ed enigmistica",
+      "descrizione": "30 casi gialli da risolvere con la logica, in tre livelli di difficoltà, con le soluzioni.",
+      "copertina": "assets/copertine/delitti-in-villa.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile 9,75 €",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Delitti+in+Villa+Andy+Brightwood&i=stripbooks"
+    }
+  ]
 }
