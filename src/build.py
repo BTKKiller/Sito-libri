@@ -335,7 +335,7 @@ def app():
     <li>Per un libro di carta basta la foto della copertina.</li>
     <li>Fino a tre scaffali, uno per ogni persona di casa, con i nomi che scegli tu.</li>
   </ul>
-  <p><a class="bottone bottone-grande" href="app/ScaffaliDiCasa.apk" download data-goatcounter-click="scarica-app" data-goatcounter-title="Download APK Scaffali di Casa">Scarica l'APK (1,7 MB)</a></p>
+  <p><a class="bottone bottone-grande" href="app/ScaffaliDiCasa.apk" download data-goatcounter-click="scarica-app" data-goatcounter-title="Download APK Scaffali di Casa">Scarica l'APK (build 5, 1,7 MB)</a></p>
   <p class="nota">Solo per Android. L'app non è ancora sul Play Store, per questo si installa dal file.</p>
 </section>
 <section class="contenitore sezione">
