@@ -29,6 +29,13 @@
       "foto": "assets/teo-avventi.jpg",
       "link": "https://www.amazon.it/stores/Teo-Avventi/author/B0HQ4KRV75",
       "bio": "Vive nella Bassa mantovana, tra campi, argini e canali di bonifica, dove d'inverno la nebbia cancella i campanili e d'estate il Po si abbassa fino a mostrare quello che nasconde. Scrive avventure e misteri per ragazzi dai 12 anni: storie di amicizia, di famiglie che si perdono e si ritrovano, di paesi che hanno qualcosa da dimenticare. Codice Nebbia è la sua prima serie, ambientata a Malcanto, un paese inventato sulle rive del Po."
+    },
+    {
+      "id": "mariangela-de-michele",
+      "nome": "Mariangela De Michele",
+      "foto": "",
+      "link": "",
+      "bio": ""
     }
   ],
   "libri": [
@@ -350,6 +357,17 @@
       "formato": "",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/07FysRfx"
+    },
+    {
+      "titolo": "Un fegato di nome Maicol",
+      "autore": "mariangela-de-michele",
+      "genere": "Memoir",
+      "descrizione": "Memoir di un doppio trapianto: sei anni di tumore, ventitré giorni di terapia intensiva e una vita che ricomincia. I capitoli alternano i ricordi della vecchia vita e il presente, la rinascita resa possibile da chi ha scelto di donare. Il ricavato va a un'associazione che si occupa dei pazienti trapiantati. Si può ordinare anche in libreria.",
+      "copertina": "assets/copertine/fegato-di-nome-maicol.jpg",
+      "prezzo": "",
+      "formato": "Cartaceo",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/03Ukg0GZ"
     }
   ],
   "novita": {

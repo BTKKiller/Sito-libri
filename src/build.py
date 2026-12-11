@@ -218,7 +218,7 @@ def autori():
             else ""
         )
         blocchi.append(f"""<section class="autore-blocco" id="{e(a["id"])}">
-  <div class="autore-testa">{foto}<div><h2>{e(a["nome"])}</h2><p>{e(a["bio"])}</p>{link}</div></div>
+  <div class="autore-testa">{foto}<div><h2>{e(a["nome"])}</h2>{f"<p>{e(a['bio'])}</p>" if a.get("bio") else ""}{link}</div></div>
   {griglia(suoi)}
 </section>""")
     corpo = f'<div class="contenitore sezione"><h1>Autori</h1>{"".join(blocchi)}</div>'
