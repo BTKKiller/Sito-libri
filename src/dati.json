@@ -43,6 +43,13 @@
       "foto": "",
       "link": "https://www.amazon.com/s?k=Molly+Whitaker&i=stripbooks",
       "bio": "Scrive in inglese libri di giochi per bambini e per adulti: cerca e trova di Natale, labirinti con i dinosauri e gialli da risolvere con i crucipuzzle a caratteri grandi. I suoi libri sono in vendita su Amazon.com."
+    },
+    {
+      "id": "sergio-beducci",
+      "nome": "Sergio Beducci",
+      "foto": "",
+      "link": "",
+      "bio": "È nato e vive a Terni. Scrive soprattutto narrativa contemporanea, romanzi di formazione, storie umoristiche e fantastiche. Ha pubblicato un'antologia di racconti nella collana \"Officina Marziani\" della CE ATE e altri racconti in antologie di diverse case editrici. Alieni psicopatici e Nessuno ci ha visti sono i suoi primi romanzi. Ama la tecnologia, la storia antica, i fumetti, il cinema d'autore e i B movie, e ascolta musica di ogni tipo, dal rock alla classica alla dance."
     }
   ],
   "libri": [
@@ -411,6 +418,28 @@
       "formato": "Cartaceo",
       "negozio": "Amazon.com",
       "link": "https://a.co/d/04ebhyM3"
+    },
+    {
+      "titolo": "Nessuno ci ha visti",
+      "autore": "sergio-beducci",
+      "genere": "Romanzi",
+      "descrizione": "Un romanzo di formazione per ragazzi e adulti che parla di rabbia, di amicizia e di ciò che resta quando si cresce troppo in fretta.",
+      "copertina": "assets/copertine/nessuno-ci-ha-visti.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 11,99 €",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/dp/B0H4LKS7LH"
+    },
+    {
+      "titolo": "Alieni psicopatici",
+      "autore": "sergio-beducci",
+      "genere": "Romanzi",
+      "descrizione": "Il romanzo di una generazione dimenticata. Un romanzo di formazione, il primo di Sergio Beducci.",
+      "copertina": "assets/copertine/alieni-psicopatici.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 12,47 €",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/dp/B086RC55RL"
     }
   ],
   "novita": {
