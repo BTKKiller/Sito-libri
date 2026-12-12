@@ -110,11 +110,15 @@ def scheda(libro):
         )
     else:
         bottone = '<span class="bottone bottone-spento">Presto disponibile</span>'
-    return f"""<article class="libro" data-genere="{e(libro.get("genere", ""))}">
+    lingua = libro.get("lingua", "") or "Italiano"
+    estero = lingua.lower() != "italiano"
+    badge = f'<p class="lingua">Libro in {e(lingua.lower())}</p>' if estero else ""
+    return f"""<article class="libro" data-genere="{e(libro.get("genere", ""))}" data-estero="{"1" if estero else ""}">
   <div class="copertina">{copertina(libro)}</div>
   <div class="libro-testo">
     <p class="genere">{e(libro.get("genere", ""))}<span class="formato">{e(libro.get("formato", ""))}</span></p>
     <h3>{e(libro["titolo"])}</h3>
+    {badge}
     <p class="autore">di <a href="autori.html#{e(autore["id"])}">{e(autore["nome"])}</a></p>
     <p class="descrizione">{e(libro.get("descrizione", ""))}</p>
     {prezzo}
@@ -183,6 +187,10 @@ def catalogo():
     filtri = "".join(
         f'<button type="button" data-filtro="{e(g)}">{e(g)}</button>' for g in generi
     )
+    # Il filtro compare solo quando c'e' almeno un libro in un'altra lingua.
+    if any((l.get("lingua") or "Italiano").lower() != "italiano" for l in LIBRI):
+        filtri += '<button type="button" data-filtro="__estero">In altre lingue</button>'
+
     corpo = f"""<section class="contenitore sezione">
   <h1>Catalogo</h1>
   <div class="filtri" role="group" aria-label="Filtra per genere">
@@ -196,7 +204,7 @@ document.querySelectorAll('.filtri button').forEach(function (b) {{
     var f = b.dataset.filtro;
     document.querySelectorAll('.filtri button').forEach(function (x) {{ x.setAttribute('aria-pressed', x === b); }});
     document.querySelectorAll('.libro').forEach(function (l) {{
-      l.hidden = f !== '' && l.dataset.genere !== f;
+      l.hidden = f === '__estero' ? !l.dataset.estero : (f !== '' && l.dataset.genere !== f);
     }});
   }});
 }});
@@ -292,9 +300,12 @@ def pubblica():
     <li>Se il libro va bene per il sito, creiamo la tua pagina autore e la scheda del libro.</li>
     <li>Il pulsante "Compra" porta al tuo negozio: le vendite e i guadagni restano tutti tuoi.</li>
   </ol>
+  <h2>Pubblichi all'estero o in un'altra lingua?</h2>
+  <p>Va bene lo stesso. Mostriamo anche libri in inglese, spagnolo, tedesco o altre lingue, venduti su Amazon.com, Amazon.de, Amazon.fr o sugli altri negozi Amazon. Sulla scheda scriviamo in che lingua è il libro, e il pulsante "Compra" porta al negozio giusto.</p>
   <h2>Cosa mandarci</h2>
   <ul>
     <li>Il link Amazon (o di un altro negozio) di ogni libro.</li>
+    <li>La lingua del libro, se non è l'italiano.</li>
     <li>La copertina in buona qualità.</li>
     <li>Due o tre righe di descrizione per ogni libro.</li>
     <li>Una breve presentazione di te e, se vuoi, una foto o un logo.</li>

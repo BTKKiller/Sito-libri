@@ -127,3 +127,4 @@ h3 { font-size: 1.15rem; margin: .1em 0 .2em; }
 .app-foto figure { margin: 0; }
 .app-foto img { width: 100%; height: auto; border-radius: 14px; border: 1px solid #e4ddd0; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
 .app-foto figcaption { font-size: .85rem; color: var(--testo-leggero); text-align: center; margin-top: .4rem; }
+.lingua { display: inline-block; width: fit-content; align-self: flex-start; font-size: .78rem; font-weight: 600; color: #2f5d4a; background: #e3efe8; border-radius: 999px; padding: .1rem .6rem; margin: 0 0 .3rem; }
