@@ -36,6 +36,13 @@
       "foto": "assets/mariangela-de-michele.jpg",
       "link": "",
       "bio": "Nata nel 1961, ha ricevuto il secondo trapianto di fegato il 1° dicembre 2021 e da quel giorno conta la sua vita in un altro modo. Ha attraversato molti ospedali, da paziente, e ha scritto il suo memoir per chi combatte una malattia, per i familiari e per chi aspetta un trapianto. Il ricavato del libro va a un'associazione che si occupa dei pazienti trapiantati."
+    },
+    {
+      "id": "molly-whitaker",
+      "nome": "Molly Whitaker",
+      "foto": "",
+      "link": "https://www.amazon.com/s?k=Molly+Whitaker&i=stripbooks",
+      "bio": "Libri di giochi in inglese per bambini e adulti: cerca e trova, labirinti e gialli da risolvere con le parole crociate. In vendita su Amazon.com."
     }
   ],
   "libri": [
@@ -368,6 +375,42 @@
       "formato": "Cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/03Ukg0GZ"
+    },
+    {
+      "titolo": "Christmas I Spy: Advent Countdown",
+      "autore": "molly-whitaker",
+      "genere": "Bambini",
+      "lingua": "Inglese",
+      "descrizione": "Un calendario dell'Avvento cerca e trova: 24 scene di Natale a colori, una al giorno, in cui cercare, contare e scrivere il numero. Domande bonus e soluzioni incluse. Età 3-6 anni.",
+      "copertina": "assets/copertine/christmas-i-spy.jpg",
+      "prezzo": "",
+      "formato": "",
+      "negozio": "Amazon.com",
+      "link": "https://www.amazon.com/s?k=Christmas+I+Spy+Advent+Countdown+Molly+Whitaker&i=stripbooks"
+    },
+    {
+      "titolo": "Dinosaur Maze Book",
+      "autore": "molly-whitaker",
+      "genere": "Bambini",
+      "lingua": "Inglese",
+      "descrizione": "60 labirinti con i dinosauri, divisi in tre livelli dal più facile al più difficile, più 20 dinosauri da colorare, curiosità e quiz. Soluzioni incluse. Età 4-8 anni.",
+      "copertina": "assets/copertine/dinosaur-maze-book.jpg",
+      "prezzo": "Prezzo indicativo: Copertina flessibile 8,99 $",
+      "formato": "Cartaceo",
+      "negozio": "Amazon.com",
+      "link": "https://www.amazon.com/s?k=Dinosaur+Maze+Book+Molly+Whitaker&i=stripbooks"
+    },
+    {
+      "titolo": "Willow Hollow Whodunits",
+      "autore": "molly-whitaker",
+      "genere": "Giochi ed enigmistica",
+      "lingua": "Inglese",
+      "descrizione": "60 gialli da risolvere in un villaggio inglese con la maestra in pensione Mabel Finch. Ogni caso ha tre sospettati e un crucipuzzle a caratteri grandi che nasconde l'indizio. Soluzioni spiegate. Volume 1.",
+      "copertina": "assets/copertine/willow-hollow-whodunits.jpg",
+      "prezzo": "",
+      "formato": "",
+      "negozio": "Amazon.com",
+      "link": "https://www.amazon.com/s?k=Willow+Hollow+Whodunits+Molly+Whitaker&i=stripbooks"
     }
   ],
   "novita": {
