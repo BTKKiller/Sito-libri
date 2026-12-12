@@ -226,11 +226,35 @@ def autori():
             if a.get("link")
             else ""
         )
-        blocchi.append(f"""<section class="autore-blocco" id="{e(a["id"])}">
+        cerca = " ".join([a["nome"]] + [l["titolo"] for l in suoi]).lower()
+        blocchi.append(f"""<section class="autore-blocco" id="{e(a["id"])}" data-cerca="{e(cerca)}">
   <div class="autore-testa">{foto}<div><h2>{e(a["nome"])}</h2>{f"<p>{e(a['bio'])}</p>" if a.get("bio") else ""}{link}</div></div>
   {griglia(suoi)}
 </section>""")
-    corpo = f'<div class="contenitore sezione"><h1>Autori</h1>{"".join(blocchi)}</div>'
+    ricerca = """<div class="cerca">
+  <label for="cerca-autore">Cerca un autore o un libro</label>
+  <input type="search" id="cerca-autore" placeholder="Scrivi un nome o un titolo" autocomplete="off">
+  <p class="nota" id="cerca-vuoto" hidden>Nessun autore trovato. Prova con un'altra parola.</p>
+</div>"""
+    script = """<script>
+(function () {
+  var norm = function (t) { return t.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, ''); };
+  var campo = document.getElementById('cerca-autore');
+  var vuoto = document.getElementById('cerca-vuoto');
+  var blocchi = document.querySelectorAll('.autore-blocco');
+  campo.addEventListener('input', function () {
+    var q = norm(campo.value.trim());
+    var visti = 0;
+    blocchi.forEach(function (b) {
+      var ok = !q || norm(b.dataset.cerca).indexOf(q) !== -1;
+      b.hidden = !ok;
+      if (ok) visti++;
+    });
+    vuoto.hidden = visti > 0;
+  });
+})();
+</script>"""
+    corpo = f'<div class="contenitore sezione"><h1>Autori</h1>{ricerca}{"".join(blocchi)}</div>{script}'
     return pagina("autori.html", "Autori", corpo, "Gli autori del sito e i loro libri.")
 
 
