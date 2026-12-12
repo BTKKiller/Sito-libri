@@ -60,6 +60,13 @@
           "url": "https://www.facebook.com/SergioBeducci/"
         }
       ]
+    },
+    {
+      "id": "gianluca-privitera",
+      "nome": "Gianluca Privitera",
+      "foto": "",
+      "link": "",
+      "bio": "Nato in Sicilia nel 1980, scrive per trasformare le esperienze della vita in storie che fanno emozionare e riflettere. La seconda prima volta è il suo primo romanzo, uscito in italiano e in francese."
     }
   ],
   "libri": [
@@ -450,6 +457,29 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://www.amazon.it/dp/B086RC55RL"
+    },
+    {
+      "titolo": "La seconda prima volta",
+      "autore": "gianluca-privitera",
+      "genere": "Romanzi",
+      "descrizione": "A cinquantacinque anni Lorenzo Ferri si risveglia nel corpo del ragazzo che era a quattordici anni, con tutti i ricordi della sua vita. Può finalmente correggere gli errori del passato, ma ogni nuova scelta rischia di privarlo delle persone che ama.",
+      "copertina": "assets/copertine/la-seconda-prima-volta.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 3,99 €",
+      "formato": "Solo ebook",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/dp/B0HTKH4M57"
+    },
+    {
+      "titolo": "La deuxième première fois",
+      "autore": "gianluca-privitera",
+      "genere": "Romanzi",
+      "lingua": "Francese",
+      "descrizione": "À cinquante-cinq ans, Lorenzo Ferri se réveille dans son corps d'adolescent de quatorze ans, tout en conservant les souvenirs de sa vie. Il peut enfin corriger les erreurs du passé, mais chaque nouveau choix risque de le priver des êtres qu'il aime. Edizione francese di La seconda prima volta.",
+      "copertina": "assets/copertine/la-deuxieme-premiere-fois.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 3,99 €",
+      "formato": "Solo ebook",
+      "negozio": "Amazon.fr",
+      "link": "https://www.amazon.fr/dp/B0HVK9J1SF"
     }
   ],
   "novita": {
