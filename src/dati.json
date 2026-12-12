@@ -73,7 +73,21 @@
       "nome": "Jessica Russotto",
       "foto": "assets/jessica-russotto.jpg",
       "link": "",
-      "bio": "Scrive romanzi rosa pieni di emozioni e di atmosfere, con un occhio speciale per la cultura coreana e i K-drama. I suoi libri sono su Amazon in cartaceo, in ebook Kindle e su Kindle Unlimited."
+      "bio": "Scrive romanzi rosa pieni di emozioni e di atmosfere, con un occhio speciale per la cultura coreana e i K-drama. I suoi libri sono su Amazon in cartaceo, in ebook Kindle e su Kindle Unlimited.",
+      "altri_link": [
+        {
+          "testo": "Facebook",
+          "url": "https://www.facebook.com/share/1LCqQ7SybP/"
+        },
+        {
+          "testo": "TikTok @jessica.russotto",
+          "url": "https://www.tiktok.com/@jessica.russotto"
+        },
+        {
+          "testo": "TikTok @jessy_book",
+          "url": "https://www.tiktok.com/@jessy_book"
+        }
+      ]
     }
   ],
   "libri": [
@@ -494,7 +508,7 @@
       "genere": "Romanzi",
       "descrizione": "\"Era solo un viaggio... finché non è diventata casa.\" Un romance ambientato a Seoul tra neve, musica e sguardi che cambiano tutto, dove un viaggio inaspettato diventa un legame profondo.",
       "copertina": "assets/copertine/sotto-la-neve-di-seoul.jpg",
-      "prezzo": "",
+      "prezzo": "Prezzo indicativo: Kindle 10,00 €, copertina flessibile 12,38 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/0351sePn"
@@ -505,7 +519,7 @@
       "genere": "Romanzi",
       "descrizione": "\"Dove il destino ha trovato casa.\" Il seguito di Sotto la neve di Seoul, dall'inverno alla primavera: nuovi inizi, emozioni forti e scelte che mettono alla prova ciò che sembrava ormai conquistato.",
       "copertina": "assets/copertine/oltre-la-neve-di-seoul.jpg",
-      "prezzo": "",
+      "prezzo": "Prezzo indicativo: Kindle 8,90 €, copertina flessibile 20,70 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/01KsJDHV"
@@ -516,7 +530,7 @@
       "genere": "Romanzi",
       "descrizione": "\"A volte basta uno sguardo per cambiare il destino.\" Due mondi lontani si sfiorano tra musica ed emozioni trattenute, in un incontro che nessuno dei due era pronto a vivere.",
       "copertina": "assets/copertine/il-silenzio-tra-le-note.jpg",
-      "prezzo": "",
+      "prezzo": "Prezzo indicativo: Kindle 5,90 €, copertina flessibile 8,31 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/03TgxXE0"
