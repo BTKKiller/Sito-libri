@@ -49,7 +49,17 @@
       "nome": "Sergio Beducci",
       "foto": "",
       "link": "",
-      "bio": "È nato e vive a Terni. Scrive soprattutto narrativa contemporanea, romanzi di formazione, storie umoristiche e fantastiche. Ha pubblicato un'antologia di racconti nella collana \"Officina Marziani\" della CE ATE e altri racconti in antologie di diverse case editrici. Alieni psicopatici e Nessuno ci ha visti sono i suoi primi romanzi. Ama la tecnologia, la storia antica, i fumetti, il cinema d'autore e i B movie, e ascolta musica di ogni tipo, dal rock alla classica alla dance."
+      "bio": "È nato e vive a Terni. Scrive soprattutto narrativa contemporanea, romanzi di formazione, storie umoristiche e fantastiche. Ha pubblicato un'antologia di racconti nella collana \"Officina Marziani\" della CE ATE e altri racconti in antologie di diverse case editrici. Alieni psicopatici e Nessuno ci ha visti sono i suoi primi romanzi. Ama la tecnologia, la storia antica, i fumetti, il cinema d'autore e i B movie, e ascolta musica di ogni tipo, dal rock alla classica alla dance. Gli piace parlare con i lettori: lo trovi sul suo blog e su Facebook.",
+      "altri_link": [
+        {
+          "testo": "Il blog Racconti d'ombra",
+          "url": "https://raccontidombra.blogspot.com/"
+        },
+        {
+          "testo": "Pagina Facebook",
+          "url": "https://www.facebook.com/SergioBeducci/"
+        }
+      ]
     }
   ],
   "libri": [

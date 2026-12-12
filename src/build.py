@@ -247,6 +247,12 @@ def autori():
             if a.get("link")
             else ""
         )
+        altri = "".join(
+            f'<a class="bottone bottone-secondario" href="{e(x["url"])}" target="_blank" rel="noopener" data-goatcounter-click="{e(evento("link-autore", a["nome"] + " " + x["testo"]))}">{e(x["testo"])}</a>'
+            for x in a.get("altri_link", [])
+        )
+        if altri:
+            link += f'<p class="altri-link">{altri}</p>'
         cerca = " ".join([a["nome"]] + [l["titolo"] for l in suoi]).lower()
         blocchi.append(f"""<section class="autore-blocco" id="{e(a["id"])}" data-cerca="{e(cerca)}">
   <div class="autore-testa">{foto}<div><h2>{e(a["nome"])}</h2>{f"<p>{e(a['bio'])}</p>" if a.get("bio") else ""}{link}</div></div>

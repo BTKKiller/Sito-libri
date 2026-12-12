@@ -133,3 +133,6 @@ h3 { font-size: 1.15rem; margin: .1em 0 .2em; }
 .cerca input { width: 100%; box-sizing: border-box; font: inherit; padding: .7rem 1rem; border: 1px solid #d8d0c2; border-radius: 999px; background: #fff; }
 .cerca input:focus { outline: 2px solid #2f5d4a; outline-offset: 1px; }
 .autore-blocco[hidden] { display: none; }
+.altri-link { display: flex; flex-wrap: wrap; gap: .5rem; }
+a.bottone.bottone-secondario { background: transparent; color: #2f5d4a; border: 1.5px solid #2f5d4a; }
+a.bottone.bottone-secondario:hover { background: #e3efe8; color: #2f5d4a; }
