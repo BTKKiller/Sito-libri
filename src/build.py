@@ -113,7 +113,7 @@ def scheda(libro):
     lingua = libro.get("lingua", "") or "Italiano"
     estero = lingua.lower() != "italiano"
     badge = f'<p class="lingua">Libro in {e(lingua.lower())}</p>' if estero else ""
-    return f"""<article class="libro" data-genere="{e(libro.get("genere", ""))}" data-estero="{"1" if estero else ""}">
+    return f"""<article class="libro" data-genere="{e(libro.get("genere", ""))}" data-estero="{"1" if estero else ""}" data-cerca="{e(" ".join([libro["titolo"], autore["nome"], libro.get("genere", ""), lingua]).lower())}">
   <div class="copertina">{copertina(libro)}</div>
   <div class="libro-testo">
     <p class="genere">{e(libro.get("genere", ""))}<span class="formato">{e(libro.get("formato", ""))}</span></p>
@@ -193,21 +193,42 @@ def catalogo():
 
     corpo = f"""<section class="contenitore sezione">
   <h1>Catalogo</h1>
+  <div class="cerca">
+    <label for="cerca-libro">Cerca un libro o un autore</label>
+    <input type="search" id="cerca-libro" placeholder="Scrivi un titolo o un nome" autocomplete="off">
+  </div>
   <div class="filtri" role="group" aria-label="Filtra per genere">
     <button type="button" data-filtro="" aria-pressed="true">Tutti</button>{filtri}
   </div>
+  <p class="nota" id="cerca-vuoto" hidden>Nessun libro trovato. Prova con un'altra parola o scegli "Tutti".</p>
   {griglia(LIBRI)}
 </section>
 <script>
-document.querySelectorAll('.filtri button').forEach(function (b) {{
-  b.addEventListener('click', function () {{
-    var f = b.dataset.filtro;
-    document.querySelectorAll('.filtri button').forEach(function (x) {{ x.setAttribute('aria-pressed', x === b); }});
+(function () {{
+  var norm = function (t) {{ return t.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, ''); }};
+  var campo = document.getElementById('cerca-libro');
+  var vuoto = document.getElementById('cerca-vuoto');
+  var f = '';
+  function aggiorna() {{
+    var q = norm(campo.value.trim());
+    var visti = 0;
     document.querySelectorAll('.libro').forEach(function (l) {{
-      l.hidden = f === '__estero' ? !l.dataset.estero : (f !== '' && l.dataset.genere !== f);
+      var okFiltro = f === '__estero' ? !!l.dataset.estero : (f === '' || l.dataset.genere === f);
+      var okTesto = !q || norm(l.dataset.cerca).indexOf(q) !== -1;
+      l.hidden = !(okFiltro && okTesto);
+      if (!l.hidden) visti++;
+    }});
+    vuoto.hidden = visti > 0;
+  }}
+  document.querySelectorAll('.filtri button').forEach(function (b) {{
+    b.addEventListener('click', function () {{
+      f = b.dataset.filtro;
+      document.querySelectorAll('.filtri button').forEach(function (x) {{ x.setAttribute('aria-pressed', x === b); }});
+      aggiorna();
     }});
   }});
-}});
+  campo.addEventListener('input', aggiorna);
+}})();
 </script>"""
     return pagina("catalogo.html", "Catalogo", corpo, "Tutti gli ebook del sito, divisi per genere.")
 
