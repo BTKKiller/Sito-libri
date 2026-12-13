@@ -99,9 +99,15 @@
     {
       "id": "luca-genga",
       "nome": "Luca Genga",
-      "foto": "",
+      "foto": "assets/luca-genga.jpg",
       "link": "",
-      "bio": "Scrive fiabe originali per bambini dai 3 agli 8 anni, adatte anche come prime letture."
+      "bio": "Nato ai confini tra Marche e Romagna, di fronte a appunti e a una tazza di caffè, racconta con uno stile ironico e poetico. Non è uno scrittore qualunque, ma un artigiano di storie la cui vita, al di fuori della pagina, è essa stessa un romanzo. È un osservatore silenzioso del genere umano, un archeologo delle emozioni. Per lui, scrivere è come navigare: si parte da un'idea, si traccia una rotta, ma bisogna sempre essere pronti a cambiare le vele per assecondare il vento dell'ispirazione. La musica è il sottofondo costante della sua vita creativa; ha bisogno di solitudine per trovare il ritmo delle sue storie. È un uomo che naviga su due mari: uno di carta e inchiostro, l'altro di acqua e vento, sempre accompagnato dalla colonna sonora perfetta per quel viaggio senza fine che è la creazione.",
+      "altri_link": [
+        {
+          "testo": "Pagina Facebook",
+          "url": "https://www.facebook.com/LucaGengaScrittore"
+        }
+      ]
     }
   ],
   "libri": [
@@ -566,8 +572,8 @@
       "genere": "Bambini",
       "descrizione": "Quattro fiabe illustrate per bambini dai 3 agli 8 anni, buone anche come prime letture. Dalla baita di un boscaiolo alle profondità dell'oceano, dai sentieri di un bosco incantato ai sotterranei di un antico castello, con emozioni, magia e qualcosa da imparare.",
       "copertina": "assets/copertine/4-fiabe-per-bambini.jpg",
-      "prezzo": "",
-      "formato": "",
+      "prezzo": "Prezzo indicativo: Kindle 8,40 €, copertina flessibile 14,25 €",
+      "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://www.amazon.it/dp/B0HTQ7NNPR"
     }
