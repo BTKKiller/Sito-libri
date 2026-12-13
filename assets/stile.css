@@ -136,3 +136,6 @@ h3 { font-size: 1.15rem; margin: .1em 0 .2em; }
 .altri-link { display: flex; flex-wrap: wrap; gap: .5rem; }
 a.bottone.bottone-secondario { background: transparent; color: #2f5d4a; border: 1.5px solid #2f5d4a; }
 a.bottone.bottone-secondario:hover { background: #e3efe8; color: #2f5d4a; }
+.suggerimenti { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; background: #eef4ef; border-radius: 16px; padding: 1.2rem 1.5rem; margin-top: 1.5rem; margin-bottom: 1.5rem; }
+.suggerimenti h2 { font-size: 1.15rem; margin: 0 0 .25rem; }
+.suggerimenti p { margin: 0; }

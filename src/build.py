@@ -70,6 +70,13 @@ def pagina(file, titolo, corpo, descrizione=None):
 {corpo}
 </main>
 <footer class="piede">
+  <div class="contenitore suggerimenti">
+    <div>
+      <h2>Hai un suggerimento?</h2>
+      <p>Un'idea per migliorare il sito o un libro da consigliare? Scrivici, leggiamo tutto.</p>
+    </div>
+    <a class="bottone bottone-secondario" href="mailto:{e(SITO.get("email", ""))}?subject=Suggerimento%20per%20{e(SITO["nome"].replace(" ", "%20"))}" data-goatcounter-click="suggerimento" data-goatcounter-title="Suggerimento">Mandaci un suggerimento</a>
+  </div>
   <div class="contenitore piede-riga">
     <p>© {SITO["anno"]} {e(SITO["nome"])}. I libri si acquistano sui negozi dei rispettivi autori.</p>
     <p><a href="chi-siamo.html">Contatti</a> · <a href="privacy.html">Privacy</a></p>
