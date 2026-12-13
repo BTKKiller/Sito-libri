@@ -88,6 +88,13 @@
           "url": "https://www.tiktok.com/@jessy_book"
         }
       ]
+    },
+    {
+      "id": "federica-de-simone",
+      "nome": "Federica De Simone",
+      "foto": "",
+      "link": "",
+      "bio": "Autrice indipendente. Pubblica con La tana di carta."
     }
   ],
   "libri": [
@@ -534,6 +541,17 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/03TgxXE0"
+    },
+    {
+      "titolo": "I fiori non chiedono il permesso",
+      "autore": "federica-de-simone",
+      "genere": "Romanzi",
+      "descrizione": "Un romanzo solarpunk sulle relazioni umane, con tematiche LGBTQIA+. Una storia che accoglie, tra natura, scelta e libertà di essere se stessi. Editore: La tana di carta.",
+      "copertina": "assets/copertine/i-fiori-non-chiedono-il-permesso.jpg",
+      "prezzo": "",
+      "formato": "",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/0dxtxJ9c"
     }
   ],
   "novita": {
