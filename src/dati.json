@@ -95,6 +95,13 @@
       "foto": "",
       "link": "",
       "bio": "Autrice indipendente, pubblica con l'editore La tana di carta."
+    },
+    {
+      "id": "luca-genga",
+      "nome": "Luca Genga",
+      "foto": "",
+      "link": "",
+      "bio": "Scrive fiabe originali per bambini dai 3 agli 8 anni, adatte anche come prime letture."
     }
   ],
   "libri": [
@@ -552,6 +559,17 @@
       "formato": "",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/0dxtxJ9c"
+    },
+    {
+      "titolo": "4 Fiabe per Bambini",
+      "autore": "luca-genga",
+      "genere": "Bambini",
+      "descrizione": "Quattro fiabe illustrate per bambini dai 3 agli 8 anni, buone anche come prime letture. Dalla baita di un boscaiolo alle profondità dell'oceano, dai sentieri di un bosco incantato ai sotterranei di un antico castello, con emozioni, magia e qualcosa da imparare.",
+      "copertina": "assets/copertine/4-fiabe-per-bambini.jpg",
+      "prezzo": "",
+      "formato": "",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/dp/B0HTQ7NNPR"
     }
   ],
   "novita": {
