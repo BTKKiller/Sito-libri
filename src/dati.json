@@ -727,12 +727,6 @@
     }
   ],
   "novita": {
-    "uscite": [
-      "Ogni quattordici febbraio",
-      "Delitto alla Vigilia",
-      "Una lettera per Natale",
-      "Natale sotto Chiave"
-    ],
     "consiglio": {
       "titolo": "Titoli di coda",
       "testo": "Il romanzo di Giorgia Morey che vi consigliamo questo mese: perfetto per le sere d'inverno, sotto una coperta. Si legge anche gratis con Kindle Unlimited."
@@ -740,6 +734,9 @@
     "speciale": {
       "titolo": "Da leggere e giocare a Natale",
       "libri": [
+        "Delitto alla Vigilia",
+        "Una lettera per Natale",
+        "Natale sotto Chiave",
         "Il mio calendario dell'Avvento",
         "La Grande Sfida di Natale",
         "Il mio libro di giochi di Natale",
@@ -747,6 +744,7 @@
         "Il Natale di una volta",
         "Il grande libro dei giochi della Befana"
       ]
-    }
+    },
+    "uscite_quante": 12
   }
 }
