@@ -713,14 +713,25 @@
       "formato": "",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/02Z9D2xF"
+    },
+    {
+      "titolo": "Ogni quattordici febbraio",
+      "autore": "andy-brightwood",
+      "genere": "Gialli",
+      "descrizione": "Un thriller nella nebbia del Mincio. Il nuovo libro di Andy Brightwood.",
+      "copertina": "assets/copertine/ogni-quattordici-febbraio.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 3,99 €, copertina flessibile 13,42 €",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/06N2q6dr"
     }
   ],
   "novita": {
     "uscite": [
+      "Ogni quattordici febbraio",
       "Delitto alla Vigilia",
       "Una lettera per Natale",
-      "Natale sotto Chiave",
-      "Il mio calendario dell'Avvento"
+      "Natale sotto Chiave"
     ],
     "consiglio": {
       "titolo": "Titoli di coda",
@@ -729,6 +740,7 @@
     "speciale": {
       "titolo": "Da leggere e giocare a Natale",
       "libri": [
+        "Il mio calendario dell'Avvento",
         "La Grande Sfida di Natale",
         "Il mio libro di giochi di Natale",
         "Il mio libro da colorare di Natale",
