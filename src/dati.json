@@ -108,6 +108,23 @@
           "url": "https://www.facebook.com/LucaGengaScrittore"
         }
       ]
+    },
+    {
+      "id": "marcello-b",
+      "nome": "Marcello B.",
+      "foto": "",
+      "link": "",
+      "bio": "Marcello Bianco, che firma i suoi romanzi come Marcello B., è nato a Nardò e vive a Merano. Maggiore dei Carabinieri in congedo e laureato all'Università di Siena, ha esordito ad agosto 2026 con il noir Dioniso. Con La Tannata di Nardò inizia la serie Le indagini di frate Anselmo, nata dai racconti che ascoltava da bambino dalla nonna. Fa volentieri presentazioni ed eventi, soprattutto in Salento.",
+      "altri_link": [
+        {
+          "testo": "Il sito dell'autore",
+          "url": "https://marcello-b-romanzithriller.netlify.app"
+        },
+        {
+          "testo": "English edition (Amazon.co.uk)",
+          "url": "https://www.amazon.co.uk/dp/B0HSYQHSJS"
+        }
+      ]
     }
   ],
   "libri": [
@@ -576,6 +593,17 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://www.amazon.it/dp/B0HTQ7NNPR"
+    },
+    {
+      "titolo": "La Tannata di Nardò – La leggenda della Rupe della Dannata",
+      "autore": "marcello-b",
+      "genere": "Gialli",
+      "descrizione": "Nardò, 1742. Una ragazza scompare e in città torna la leggenda della Tannata, la giovane che si gettò dalla scogliera di Porto Selvaggio per sfuggire al Conte Guercio. Indaga frate Anselmo, un francescano che non crede ai fantasmi. Primo volume della serie Le indagini di frate Anselmo.",
+      "copertina": "",
+      "prezzo": "",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/dp/B0HS8222XX"
     }
   ],
   "novita": {
