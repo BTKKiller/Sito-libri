@@ -112,7 +112,24 @@ def blocco_newsletter():
     </div>
     <div class="newsletter-modulo"><div class="ml-embedded" data-form="{e(form)}"></div></div>
   </div>
-</section>"""
+</section>
+<script>
+(function () {{
+  // Traduce in italiano i testi del modulo MailerLite appena compare.
+  var box = document.querySelector('.newsletter-modulo');
+  function traduci() {{
+    box.querySelectorAll('input[type="email"], input[name="fields[email]"]').forEach(function (i) {{ i.placeholder = 'La tua email'; }});
+    box.querySelectorAll('.ml-form-embedSubmit button.primary').forEach(function (b) {{ if (b.textContent.trim() !== 'Iscrivimi') b.textContent = 'Iscrivimi'; }});
+    var ok = box.querySelector('.ml-form-successContent');
+    if (ok) {{
+      var h = ok.querySelector('h4'), p = ok.querySelector('p');
+      if (h && h.textContent !== 'Grazie!') h.textContent = 'Grazie!';
+      if (p && p.textContent.indexOf('Controlla') !== 0) p.textContent = "Controlla la tua email: ti abbiamo scritto per confermare l'iscrizione.";
+    }}
+  }}
+  new MutationObserver(traduci).observe(box, {{ childList: true, subtree: true }});
+}})();
+</script>"""
 
 
 def copertina(libro):

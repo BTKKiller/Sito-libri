@@ -145,3 +145,6 @@ a.bottone.bottone-secondario:hover { background: #e3efe8; color: #2f5d4a; }
 .newsletter-modulo { min-height: 120px; }
 .newsletter-modulo .ml-form-embedContainer, .newsletter-modulo .ml-form-embedWrapper { margin: 0 !important; }
 @media (max-width: 760px) { .newsletter { grid-template-columns: 1fr; padding: 1.4rem; } }
+.newsletter-modulo .ml-form-embedContent:not(.ml-form-successContent) { display: none !important; }
+.newsletter-modulo .ml-form-embedWrapper { border-radius: 14px !important; }
+.newsletter-modulo .ml-form-embedSubmit button.primary { background: #c8862a !important; border-color: #c8862a !important; font-weight: 600 !important; }
