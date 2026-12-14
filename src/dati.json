@@ -141,21 +141,21 @@
       "nome": "Andrea Fornari",
       "foto": "",
       "link": "",
-      "bio": "Pubblica con La tana di carta."
+      "bio": "Appassionato di cucina pratica e di tecnologia domestica, da anni sperimenta con robot da cucina, vapore e cotture smart per dimostrare che mangiare bene non richiede ore ai fornelli. Nei suoi libri trasforma ricette e strumenti in guide semplici, passo dopo passo, per chi ha poco tempo ma non vuole rinunciare al gusto. Pubblica con La tana di carta."
     },
     {
       "id": "lorenzo-valente",
       "nome": "Lorenzo Valente",
       "foto": "",
       "link": "",
-      "bio": "Pubblica con La tana di carta."
+      "bio": "Scrive guide pratiche e workbook per chi vuole vivere le giornate con più calma. Il suo approccio è semplice: esercizi brevi, linguaggio chiaro e piccole abitudini da ripetere ogni giorno. In Notti Tranquille propone un percorso di 21 sere, da cinque minuti ciascuna, per rallentare i pensieri e chiudere la giornata con più serenità. Pubblica con La tana di carta."
     },
     {
       "id": "sofia-desio",
       "nome": "Sofia Desio",
       "foto": "",
       "link": "",
-      "bio": "Pubblica con La tana di carta."
+      "bio": "Scrive e disegna storie gentili e coraggiose per chi non si trova sugli scaffali delle librerie: bambine che sognano in grande, ragazze che si sentono fuori posto, donne che vogliono fare la differenza. Pubblica con La tana di carta."
     }
   ],
   "libri": [
@@ -653,9 +653,9 @@
       "autore": "federica-de-simone",
       "genere": "Romanzi",
       "descrizione": "Un libro toccante e ironico sull'amicizia e l'amore tra donne. Editore: La tana di carta.",
-      "copertina": "",
-      "prezzo": "",
-      "formato": "",
+      "copertina": "assets/copertine/la-terrazza-sopra-la-libreria.jpg",
+      "prezzo": "Prezzo indicativo: ebook 4,90 €, cartaceo 16,42 €",
+      "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/evwDVVu"
     },
@@ -664,9 +664,9 @@
       "autore": "federica-de-simone",
       "genere": "Romanzi",
       "descrizione": "Una storia tra arte e famiglie arcobaleno. Editore: La tana di carta.",
-      "copertina": "",
-      "prezzo": "",
-      "formato": "",
+      "copertina": "assets/copertine/l-arte-della-speranza.jpg",
+      "prezzo": "Prezzo indicativo: ebook 5 €, cartaceo 16 €",
+      "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/00ZbYlmc"
     },
@@ -675,9 +675,9 @@
       "autore": "andrea-fornari",
       "genere": "Manuali e quaderni",
       "descrizione": "Il manuale per chi ha un robot da cucina appena comprato, ricevuto in regalo o chiuso nell'armadio. Editore: La tana di carta.",
-      "copertina": "",
-      "prezzo": "",
-      "formato": "",
+      "copertina": "assets/copertine/cucinare-smart.jpg",
+      "prezzo": "Prezzo indicativo: ebook 2,99 €, cartaceo 9,99 €",
+      "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/03pqBKSy"
     },
@@ -686,9 +686,9 @@
       "autore": "lorenzo-valente",
       "genere": "Manuali e quaderni",
       "descrizione": "Un quaderno guidato: 5 minuti ogni sera per fermare i pensieri e dormire meglio. Editore: La tana di carta.",
-      "copertina": "",
-      "prezzo": "",
-      "formato": "",
+      "copertina": "assets/copertine/notti-tranquille.jpg",
+      "prezzo": "Prezzo indicativo: ebook 2,99 €, cartaceo 9,99 €",
+      "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/0498dxWJ"
     },
@@ -697,9 +697,9 @@
       "autore": "sofia-desio",
       "genere": "Da colorare per adulti",
       "descrizione": "Poesie femministe da leggere e colorare. Editore: La tana di carta.",
-      "copertina": "",
-      "prezzo": "",
-      "formato": "",
+      "copertina": "assets/copertine/poesie-femministe-da-colorare.jpg",
+      "prezzo": "Prezzo indicativo: cartaceo 9,99 €",
+      "formato": "Solo cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/08bVBwOh"
     },
@@ -709,8 +709,8 @@
       "genere": "Da colorare per adulti",
       "descrizione": "Mandala da colorare per rilassarsi durante le feste. Editore: La tana di carta.",
       "copertina": "",
-      "prezzo": "",
-      "formato": "",
+      "prezzo": "Prezzo indicativo: cartaceo 9,99 €",
+      "formato": "Solo cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/02Z9D2xF"
     },
