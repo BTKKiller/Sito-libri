@@ -94,7 +94,21 @@
       "nome": "Federica De Simone",
       "foto": "",
       "link": "",
-      "bio": "Autrice indipendente, pubblica con l'editore La tana di carta."
+      "bio": "Federica De Simone Ciuffetelli è psicoterapeuta e libroterapeuta, ricercatrice onoraria alla Birkbeck University di Londra. Per dieci anni ha insegnato all'Istituto Italiano di Sessuologia Scientifica e ha coordinato il servizio psicologico di Gay Help Line. Ha pubblicato ricerche sulle famiglie arcobaleno e sui migranti LGBTQIA+. È docente specializzata nel sostegno, formatrice transfemminista, lettrice compulsiva e scrittrice. Pubblica con La tana di carta.",
+      "altri_link": [
+        {
+          "testo": "Instagram @libroterapia_roma",
+          "url": "https://www.instagram.com/libroterapia_roma/"
+        },
+        {
+          "testo": "La tana di carta su Facebook",
+          "url": "https://www.facebook.com/share/1KjNX5rtFU/"
+        },
+        {
+          "testo": "La tana di carta su Instagram",
+          "url": "https://www.instagram.com/latanadicartaeditrice/"
+        }
+      ]
     },
     {
       "id": "luca-genga",
@@ -572,10 +586,10 @@
       "titolo": "I fiori non chiedono il permesso",
       "autore": "federica-de-simone",
       "genere": "Romanzi",
-      "descrizione": "Un romanzo solarpunk sulle relazioni umane, con tematiche LGBTQIA+. Una storia che accoglie, tra natura, scelta e libertà di essere se stessi. Editore: La tana di carta.",
+      "descrizione": "Un racconto solarpunk per adolescentə di tutte le età. In un futuro dove il mondo si ricostruisce a partire dalla cura e dalla disobbedienza gentile, Kaïra, Nai, Lira e Isel scoprono, tra giardini che cantano e comunità fluide, che non serve avere una forma fissa per fiorire. Una storia piena di speranza sulle identità queer e sulle reti affettive. Editore: La tana di carta.",
       "copertina": "assets/copertine/i-fiori-non-chiedono-il-permesso.jpg",
-      "prezzo": "",
-      "formato": "",
+      "prezzo": "Prezzo indicativo: ebook 4 €, cartaceo 12 €",
+      "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/0dxtxJ9c"
     },
