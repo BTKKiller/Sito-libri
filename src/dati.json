@@ -135,6 +135,27 @@
           "url": "https://marcello-b-romanzithriller.netlify.app"
         }
       ]
+    },
+    {
+      "id": "andrea-fornari",
+      "nome": "Andrea Fornari",
+      "foto": "",
+      "link": "",
+      "bio": "Pubblica con La tana di carta."
+    },
+    {
+      "id": "lorenzo-valente",
+      "nome": "Lorenzo Valente",
+      "foto": "",
+      "link": "",
+      "bio": "Pubblica con La tana di carta."
+    },
+    {
+      "id": "sofia-desio",
+      "nome": "Sofia Desio",
+      "foto": "",
+      "link": "",
+      "bio": "Pubblica con La tana di carta."
     }
   ],
   "libri": [
@@ -626,6 +647,72 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon.co.uk",
       "link": "https://www.amazon.co.uk/dp/B0HSYQHSJS"
+    },
+    {
+      "titolo": "La terrazza sopra la libreria",
+      "autore": "federica-de-simone",
+      "genere": "Romanzi",
+      "descrizione": "Un libro toccante e ironico sull'amicizia e l'amore tra donne. Editore: La tana di carta.",
+      "copertina": "",
+      "prezzo": "",
+      "formato": "",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/evwDVVu"
+    },
+    {
+      "titolo": "L'arte della speranza",
+      "autore": "federica-de-simone",
+      "genere": "Romanzi",
+      "descrizione": "Una storia tra arte e famiglie arcobaleno. Editore: La tana di carta.",
+      "copertina": "",
+      "prezzo": "",
+      "formato": "",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/00ZbYlmc"
+    },
+    {
+      "titolo": "Cucinare Smart",
+      "autore": "andrea-fornari",
+      "genere": "Manuali e quaderni",
+      "descrizione": "Il manuale per chi ha un robot da cucina appena comprato, ricevuto in regalo o chiuso nell'armadio. Editore: La tana di carta.",
+      "copertina": "",
+      "prezzo": "",
+      "formato": "",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/03pqBKSy"
+    },
+    {
+      "titolo": "Notti Tranquille",
+      "autore": "lorenzo-valente",
+      "genere": "Manuali e quaderni",
+      "descrizione": "Un quaderno guidato: 5 minuti ogni sera per fermare i pensieri e dormire meglio. Editore: La tana di carta.",
+      "copertina": "",
+      "prezzo": "",
+      "formato": "",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/0498dxWJ"
+    },
+    {
+      "titolo": "Poesie femministe da colorare",
+      "autore": "sofia-desio",
+      "genere": "Da colorare per adulti",
+      "descrizione": "Poesie femministe da leggere e colorare. Editore: La tana di carta.",
+      "copertina": "",
+      "prezzo": "",
+      "formato": "",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/08bVBwOh"
+    },
+    {
+      "titolo": "Mandala di Natale antistress",
+      "autore": "sofia-desio",
+      "genere": "Da colorare per adulti",
+      "descrizione": "Mandala da colorare per rilassarsi durante le feste. Editore: La tana di carta.",
+      "copertina": "",
+      "prezzo": "",
+      "formato": "",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/02Z9D2xF"
     }
   ],
   "novita": {
