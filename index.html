@@ -152,6 +152,18 @@ ml('account', '2868160');
   function traduci() {
     box.querySelectorAll('input[type="email"], input[name="fields[email]"]').forEach(function (i) { i.placeholder = 'La tua email'; });
     box.querySelectorAll('.ml-form-embedSubmit button.primary').forEach(function (b) { if (b.textContent.trim() !== 'Iscrivimi') b.textContent = 'Iscrivimi'; });
+    box.querySelectorAll('.ml-form-embedContent').forEach(function (c) {
+      if (!c.classList.contains('ml-form-successContent') && !c.closest('.ml-form-successBody')) c.style.setProperty('display', 'none', 'important');
+    });
+    box.querySelectorAll('h4, p').forEach(function (t) {
+      var x = t.textContent.trim();
+      if (x === 'Newsletter' || x.indexOf('Signup for news') === 0) t.style.setProperty('display', 'none', 'important');
+    });
+    box.querySelectorAll('.ml-form-embedSubmit button').forEach(function (b) {
+      b.style.setProperty('background-color', '#c8862a', 'important');
+      b.style.setProperty('border-color', '#c8862a', 'important');
+      b.style.setProperty('color', '#ffffff', 'important');
+    });
     var ok = box.querySelector('.ml-form-successContent');
     if (ok) {
       var h = ok.querySelector('h4'), p = ok.querySelector('p');
@@ -160,6 +172,7 @@ ml('account', '2868160');
     }
   }
   new MutationObserver(traduci).observe(box, { childList: true, subtree: true });
+  traduci();
 })();
 </script>
 </main>
