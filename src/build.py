@@ -42,6 +42,7 @@ def evento(prefisso, testo):
 
 
 def pagina(file, titolo, corpo, descrizione=None):
+    ml = mailerlite_script() if 'class="ml-embedded"' in corpo else ""
     nav = "".join(
         f'<a href="{href}"{" aria-current=\"page\"" if href == file else ""}>{e(nome)}</a>'
         for href, nome in MENU
@@ -58,6 +59,7 @@ def pagina(file, titolo, corpo, descrizione=None):
 <link rel="stylesheet" href="assets/stile.css">
 <link rel="icon" href="assets/icona.svg" type="image/svg+xml">
 {statistiche()}
+{ml}
 </head>
 <body>
 <header class="testata">
@@ -85,6 +87,32 @@ def pagina(file, titolo, corpo, descrizione=None):
 </body>
 </html>
 """
+
+
+def mailerlite_script():
+    acc = SITO.get("mailerlite_account")
+    if not acc:
+        return ""
+    return f"""<script>
+(function(w,d,e,u,f,l,n){{w[f]=w[f]||function(){{(w[f].q=w[f].q||[]).push(arguments);}},l=d.createElement(e),l.async=1,l.src=u,
+n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);}})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+ml('account', '{e(acc)}');
+</script>"""
+
+
+def blocco_newsletter():
+    form = SITO.get("mailerlite_form")
+    if not form:
+        return ""
+    return f"""<section class="contenitore sezione">
+  <div class="newsletter">
+    <div class="newsletter-testo">
+      <h2>Avvisami delle novità</h2>
+      <p>Lascia la tua email e ti scriviamo quando esce un libro nuovo o quando c'è un'offerta. Poche mail, niente pubblicità di altri. Puoi cancellarti quando vuoi.</p>
+    </div>
+    <div class="newsletter-modulo"><div class="ml-embedded" data-form="{e(form)}"></div></div>
+  </div>
+</section>"""
 
 
 def copertina(libro):
@@ -186,6 +214,7 @@ def home():
   <h2>Scrivi anche tu?</h2>
   <p>Se hai pubblicato un ebook e vuoi farlo conoscere, guarda come <a href="pubblica.html">pubblicare con noi</a>. È gratis.</p>
 </section>"""
+    corpo += blocco_newsletter()
     return pagina("index.html", "Home", corpo)
 
 
@@ -341,7 +370,7 @@ def novita():
   <h1>Novità</h1>
   <p class="sottotitolo">I libri appena usciti, il consiglio del mese e le letture di stagione.</p>
 </section>
-{"".join(sezioni)}"""
+{"".join(sezioni)}{blocco_newsletter()}"""
     return pagina("novita.html", "Novità", corpo, "Le ultime uscite e il consiglio del mese.")
 
 
@@ -448,6 +477,7 @@ def privacy():
   <h1>Privacy</h1>
   {privacy_statistiche()}
   <p>Il sito è ospitato da GitHub Pages, che può registrare dati tecnici delle visite, come l'indirizzo IP, per motivi di sicurezza.</p>
+  <p>Se ti iscrivi alla newsletter dal modulo "Avvisami delle novità", la tua email viene salvata su <a href="https://www.mailerlite.com/legal/privacy-policy" target="_blank" rel="noopener">MailerLite</a> e usata solo per mandarti le novità del sito. Il modulo usa Google reCAPTCHA contro lo spam. In fondo a ogni mail c'è il link per cancellarti.</p>
   <p>Quando premi un pulsante di acquisto vai sul sito del negozio (per esempio Amazon), che ha una sua informativa privacy.</p>
   <p>Per domande scrivi dalla pagina <a href="chi-siamo.html">Chi siamo</a>.</p>
 </section>"""

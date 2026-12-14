@@ -139,3 +139,9 @@ a.bottone.bottone-secondario:hover { background: #e3efe8; color: #2f5d4a; }
 .suggerimenti { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; background: #eef4ef; border-radius: 16px; padding: 1.2rem 1.5rem; margin-top: 1.5rem; margin-bottom: 1.5rem; }
 .suggerimenti h2 { font-size: 1.15rem; margin: 0 0 .25rem; }
 .suggerimenti p { margin: 0; }
+.newsletter { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: center; background: #2f5d4a; color: #fff; border-radius: 18px; padding: 1.8rem 2rem; }
+.newsletter h2 { color: #fff; margin: 0 0 .5rem; }
+.newsletter p { color: #e3efe8; margin: 0; }
+.newsletter-modulo { min-height: 120px; }
+.newsletter-modulo .ml-form-embedContainer, .newsletter-modulo .ml-form-embedWrapper { margin: 0 !important; }
+@media (max-width: 760px) { .newsletter { grid-template-columns: 1fr; padding: 1.4rem; } }
