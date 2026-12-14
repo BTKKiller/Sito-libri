@@ -726,6 +726,17 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/06N2q6dr"
+    },
+    {
+      "titolo": "Delitto a San Valentino",
+      "autore": "andy-brightwood",
+      "genere": "Giochi ed enigmistica",
+      "descrizione": "Un'escape room in un libro, da giocare in due. Corte Brina, 1° febbraio: la cioccolatiera Ottavia Bellini viene trovata morta. Dal 1° al 14 febbraio, un capitolo al giorno: 14 enigmi, 6 sospettati e un solo colpevole. Ognuno dei due detective ha le sue pagine segrete, e il caso si risolve solo parlando. Aiuti e soluzioni inclusi, niente app. 104 pagine, formato grande.",
+      "copertina": "assets/copertine/delitto-a-san-valentino.jpg",
+      "prezzo": "Prezzo indicativo: copertina flessibile 12,99 €",
+      "formato": "Solo cartaceo",
+      "negozio": "Amazon",
+      "link": ""
     }
   ],
   "novita": {
