@@ -748,6 +748,17 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/0gOLH4ef"
+    },
+    {
+      "titolo": "Quanto mi conosci davvero?",
+      "autore": "giorgia-morey",
+      "genere": "Giochi ed enigmistica",
+      "descrizione": "Quiz, giochi e sfide per coppie, da compilare in due. Dentro: un quiz in 4 round e 60 domande con verdetto finale, 60 domande per parlarsi davvero, 50 dilemmi «Preferiresti…?», crucipuzzle, cruciverba, anagrammi e labirinti a cuore con le soluzioni, 30 sfide, un conto alla rovescia dal 1° al 14 febbraio e 24 buoni d'amore da ritagliare. Va bene per qualsiasi coppia. Formato grande, 116 pagine.",
+      "copertina": "assets/copertine/quanto-mi-conosci-davvero.jpg",
+      "prezzo": "Prezzo indicativo: copertina flessibile 10,39 €",
+      "formato": "Solo cartaceo",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/07KMjOZX"
     }
   ],
   "novita": {
