@@ -158,6 +158,13 @@
       "foto": "",
       "link": "",
       "bio": "Scrive e disegna storie gentili e coraggiose per chi non si trova sugli scaffali delle librerie: bambine che sognano in grande, ragazze che si sentono fuori posto, donne che vogliono fare la differenza. Pubblica con La tana di carta."
+    },
+    {
+      "id": "giuseppe-di-foggia",
+      "nome": "Giuseppe Di Foggia",
+      "foto": "",
+      "link": "",
+      "bio": "Ricercatore in ambito clinico, scrive per emozionare, esplorare territori fuori dagli schemi e far riflettere. Quando gli uomini erano dèi è il suo romanzo d'esordio, tra fantascienza e suggestioni mitologiche."
     }
   ],
   "libri": [
@@ -759,6 +766,17 @@
       "formato": "Solo cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/07KMjOZX"
+    },
+    {
+      "titolo": "Quando gli uomini erano dèi",
+      "autore": "giuseppe-di-foggia",
+      "genere": "Fantascienza",
+      "descrizione": "Otto mesi nel buio dello spazio, una missione da cui dipende il futuro dell'umanità e un segreto che non doveva essere scoperto. Un romanzo breve di fantascienza speculativa, claustrofobico e teso, su quanto siamo disposti a sacrificare per qualcosa di cui forse non vedremo mai i risultati.",
+      "copertina": "",
+      "prezzo": "",
+      "formato": "",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/0jabiyZR"
     }
   ],
   "novita": {
