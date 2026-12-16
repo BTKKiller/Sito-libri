@@ -182,9 +182,15 @@
     {
       "id": "cristiano-sanna",
       "nome": "Cristiano Sanna",
-      "foto": "",
+      "foto": "assets/cristiano-sanna.jpg",
       "link": "",
-      "bio": ""
+      "bio": "Racconta la sua vita e le sue passioni. \"La mia mamma\" è il suo primo libro: la storia di sua madre Bruna, scritta per non dimenticarla.",
+      "altri_link": [
+        {
+          "testo": "Instagram",
+          "url": "https://www.instagram.com/cristiano83sanna"
+        }
+      ]
     }
   ],
   "libri": [
@@ -818,7 +824,7 @@
       "prezzo": "Prezzo indicativo: copertina flessibile 14,99 €",
       "formato": "Solo cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/s?k=Cristiano+Sanna+La+mia+mamma"
+      "link": "https://amzn.eu/d/0gq0EpCW"
     }
   ],
   "novita": {
