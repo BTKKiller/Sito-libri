@@ -178,6 +178,13 @@
           "url": "https://www.instagram.com/EddysViola93"
         }
       ]
+    },
+    {
+      "id": "cristiano-sanna",
+      "nome": "Cristiano Sanna",
+      "foto": "",
+      "link": "",
+      "bio": ""
     }
   ],
   "libri": [
@@ -801,6 +808,17 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/0dXr7R1t"
+    },
+    {
+      "titolo": "La mia mamma: una storia d'amore, famiglia e coraggio",
+      "autore": "cristiano-sanna",
+      "genere": "Memoir",
+      "descrizione": "Cristiano racconta la vita di sua madre, Bruna, attraverso ricordi, fotografie e momenti di ogni giorno: l'infanzia, la famiglia che ha costruito, i sacrifici e le difficoltà, i momenti felici. Un racconto intimo e sincero, scritto per tenere vivi i ricordi e lasciarli alle persone più care.",
+      "copertina": "assets/copertine/la-mia-mamma.jpg",
+      "prezzo": "Prezzo indicativo: copertina flessibile 14,99 €",
+      "formato": "Solo cartaceo",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/s?k=Cristiano+Sanna+La+mia+mamma"
     }
   ],
   "novita": {
