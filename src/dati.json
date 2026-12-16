@@ -171,7 +171,13 @@
       "nome": "E. Viola",
       "foto": "assets/e-viola.jpg",
       "link": "",
-      "bio": "Scrittore emergente italiano dall'animo poliedrico, mosso dal bisogno di dare forma alla fantasia con linguaggi, generi e atmosfere sempre diversi. Ha iniziato partecipando a concorsi letterari dedicati alle fiabe, per poi passare al techno-thriller distopico e alla fantascienza, dove esplora il rapporto tra tecnologia, psicologia e libertà individuale. La polizia dei social è il suo romanzo d'esordio."
+      "bio": "Scrittore emergente italiano dall'animo poliedrico, mosso dal bisogno di dare forma alla fantasia con linguaggi, generi e atmosfere sempre diversi. Ha iniziato partecipando a concorsi letterari dedicati alle fiabe, per poi passare al techno-thriller distopico e alla fantascienza, dove esplora il rapporto tra tecnologia, psicologia e libertà individuale. La polizia dei social è il suo romanzo d'esordio.",
+      "altri_link": [
+        {
+          "testo": "Instagram",
+          "url": "https://www.instagram.com/EddysViola93"
+        }
+      ]
     }
   ],
   "libri": [
