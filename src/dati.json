@@ -165,6 +165,13 @@
       "foto": "assets/giuseppe-di-foggia.jpg",
       "link": "",
       "bio": "Ricercatore in ambito clinico, scrive per emozionare, esplorare territori fuori dagli schemi e far riflettere. Quando gli uomini erano dèi è il suo romanzo d'esordio, tra fantascienza e suggestioni mitologiche."
+    },
+    {
+      "id": "e-viola",
+      "nome": "E. Viola",
+      "foto": "assets/e-viola.jpg",
+      "link": "",
+      "bio": "Scrittore emergente italiano dall'animo poliedrico, mosso dal bisogno di dare forma alla fantasia con linguaggi, generi e atmosfere sempre diversi. Ha iniziato partecipando a concorsi letterari dedicati alle fiabe, per poi passare al techno-thriller distopico e alla fantascienza, dove esplora il rapporto tra tecnologia, psicologia e libertà individuale. La polizia dei social è il suo romanzo d'esordio."
     }
   ],
   "libri": [
@@ -777,6 +784,17 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/0jabiyZR"
+    },
+    {
+      "titolo": "La polizia dei social",
+      "autore": "e-viola",
+      "genere": "Fantascienza",
+      "descrizione": "Un techno-thriller distopico. A Enea scivola di mano lo smartphone, il vetro va in frantumi e il mondo connesso si spegne: niente notifiche, niente feed. Il silenzio diventa un sollievo, ma in un futuro vicinissimo al nostro restare offline è un'anomalia intollerabile. In pochi giorni la sua disconnessione diventa un caso nazionale, e Enea un bersaglio da rimettere in riga per il bene comune.",
+      "copertina": "assets/copertine/la-polizia-dei-social.jpg",
+      "prezzo": "",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/0dXr7R1t"
     }
   ],
   "novita": {
