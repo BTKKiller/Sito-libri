@@ -41,7 +41,7 @@ def evento(prefisso, testo):
     return f"{prefisso}-{slug}"
 
 
-def pagina(file, titolo, corpo, descrizione=None):
+def pagina(file, titolo, corpo, descrizione=None, lingua="it"):
     ml = mailerlite_script() if 'class="ml-embedded"' in corpo else ""
     nav = "".join(
         f'<a href="{href}"{" aria-current=\"page\"" if href == file else ""}>{e(nome)}</a>'
@@ -50,7 +50,7 @@ def pagina(file, titolo, corpo, descrizione=None):
     titolo_completo = SITO["nome"] if file == "index.html" else f"{titolo} · {SITO['nome']}"
     desc = descrizione or SITO["motto"]
     return f"""<!DOCTYPE html>
-<html lang="it">
+<html lang="{lingua}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -81,7 +81,7 @@ def pagina(file, titolo, corpo, descrizione=None):
   </div>
   <div class="contenitore piede-riga">
     <p>© {SITO["anno"]} {e(SITO["nome"])}. I libri si acquistano sui negozi dei rispettivi autori.</p>
-    <p><a href="chi-siamo.html">Contatti</a> · <a href="privacy.html">Privacy</a></p>
+    <p><a href="chi-siamo.html">Contatti</a> · <a href="privacy.html">Privacy</a> · <a href="publish-in-italy.html" lang="en">Authors from abroad</a></p>
   </div>
 </footer>
 </body>
@@ -437,8 +437,51 @@ def pubblica():
   </ul>
   <p><a class="bottone bottone-grande" href="{e(mailto)}">Scrivici la tua proposta</a></p>
   <p class="nota">Se il pulsante non apre la posta, scrivi a {e(email)}.</p>
+  <p class="nota" lang="en">Not Italian? <a href="publish-in-italy.html">Read this page in English</a>.</p>
 </section>"""
     return pagina("pubblica.html", "Pubblica con noi", corpo, "Sei un autore indipendente? Mostra gratis i tuoi libri su questo sito.")
+
+
+def publish_en():
+    email = SITO.get("email", "")
+    mailto = f"mailto:{email}?subject=" + ("Book proposal for " + SITO["nome"]).replace(" ", "%20")
+    corpo = f"""<section class="contenitore sezione stretto">
+  <h1>Show your book to Italian readers</h1>
+  <p class="sottotitolo">{e(SITO["nome"])} is a small Italian website for independent authors. If you are an author from another country, we can add your books here for free.</p>
+  <h2>Who we are</h2>
+  <p>We are independent authors who self-publish on Amazon. We started this site to show our books and the books of other indie writers to readers in Italy. The site is in Italian and so are most of our readers.</p>
+  <h2>How it works</h2>
+  <ol class="passi">
+    <li>You email us at <a href="{e(mailto)}">{e(email)}</a>.</li>
+    <li>We read your proposal and reply, in English.</li>
+    <li>If the book fits the site, we create your author page and a page for each book, with a short description in Italian.</li>
+    <li>The "Compra" (Buy) button links to your own store, for example Amazon.com, Amazon.it or Amazon.de. All sales and royalties stay with you.</li>
+  </ol>
+  <h2>Which books</h2>
+  <ul>
+    <li>Books already translated into Italian, or written in Italian.</li>
+    <li>Books in English or other languages that can be bought from Italy. We label them clearly, for example "Libro in inglese", and readers can find them under "In altre lingue" in the catalogue.</li>
+  </ul>
+  <h2>What to send us</h2>
+  <ul>
+    <li>The store link for each book.</li>
+    <li>The language of each book.</li>
+    <li>A good quality cover image.</li>
+    <li>Two or three lines about each book. English is fine: we write the Italian text for you.</li>
+    <li>A short bio and, if you like, a photo or logo.</li>
+  </ul>
+  <h2>The rules</h2>
+  <ul>
+    <li>The book must be yours and already on sale.</li>
+    <li>We choose which books to show, to keep the site suitable for everyone.</li>
+    <li>You can ask us to remove your books at any time.</li>
+    <li>It is free. We only ask you to share the site with your readers.</li>
+  </ul>
+  <p><a class="bottone bottone-grande" href="{e(mailto)}">Send us your book</a></p>
+  <p class="nota">If the button does not open your email app, write to {e(email)}.</p>
+  <p class="nota" lang="it">Sei italiano? <a href="pubblica.html">Leggi la pagina in italiano</a>.</p>
+</section>"""
+    return pagina("publish-in-italy.html", "Publish in Italy", corpo, "Independent author from abroad? Show your books to Italian readers for free.", lingua="en")
 
 
 def app():
@@ -524,6 +567,7 @@ def main():
         ("pubblica.html", pubblica),
         ("novita.html", novita),
         ("app.html", app),
+        ("publish-in-italy.html", publish_en),
     ]:
         (ROOT / nome).write_text(fn(), encoding="utf-8")
     # Il file CNAME collega il dominio: si attiva solo dopo aver impostato i DNS su Hostinger.
