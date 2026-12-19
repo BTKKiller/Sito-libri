@@ -54,6 +54,7 @@ def pagina(file, titolo, corpo, descrizione=None, lingua="it"):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="p:domain_verify" content="30fe91782f3455f085bf6044c31de18c"/>
 <title>{e(titolo_completo)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="stylesheet" href="assets/stile.css">
