@@ -206,9 +206,15 @@
     {
       "id": "debora-jeric",
       "nome": "Debora Jeric",
-      "foto": "",
+      "foto": "assets/debora-jeric.jpg",
       "link": "",
-      "bio": "Psicoterapeuta e autrice esordiente. Nel suo lavoro ascolta ogni giorno storie di famiglie, silenzi e ferite che passano da una generazione all'altra. Quando scrive, cerca di dare voce a chi non si è mai sentito visto e ascoltato."
+      "bio": "Psicoterapeuta e autrice esordiente. Nel suo lavoro ascolta ogni giorno storie di famiglie, silenzi e ferite che passano da una generazione all'altra. Quando scrive, cerca di dare voce a chi non si è mai sentito visto e ascoltato.",
+      "altri_link": [
+        {
+          "testo": "Instagram",
+          "url": "https://www.instagram.com/deborajeric/"
+        }
+      ]
     }
   ],
   "libri": [
