@@ -202,6 +202,13 @@
       "foto": "",
       "link": "",
       "bio": "Autrice indipendente. Le piace cambiare genere da un libro all'altro, dalla narrativa ispirata a storie vere al dark fantasy, e cura soprattutto i personaggi, le atmosfere e le emozioni delle sue storie."
+    },
+    {
+      "id": "debora-jeric",
+      "nome": "Debora Jeric",
+      "foto": "",
+      "link": "",
+      "bio": "Psicoterapeuta e autrice esordiente. Nel suo lavoro ascolta ogni giorno storie di famiglie, silenzi e ferite che passano da una generazione all'altra. Quando scrive, cerca di dare voce a chi non si è mai sentito visto e ascoltato."
     }
   ],
   "libri": [
@@ -858,6 +865,17 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://www.amazon.it/dp/B0HTXFQCK2"
+    },
+    {
+      "titolo": "Dove nessuno ti guarda",
+      "autore": "debora-jeric",
+      "genere": "Romanzi",
+      "descrizione": "Una saga familiare nell'Italia del dopoguerra, ispirata alla storia vera di Claudio e Lucia. Claudio nasce nel 1943 a Postumia e coltiva il canto di nascosto dal padre. Lucia cresce nell'Agro Pontino tra povertà e silenzi, e scambia per amore l'ossessione di Nicola. Si incontrano in una fabbrica di ceramiche e provano a costruire la famiglia che non hanno mai avuto, ma il passato e l'ombra di Nicola li inseguono. 464 pagine.",
+      "copertina": "assets/copertine/dove-nessuno-ti-guarda.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 14,90 €, gratis con Kindle Unlimited",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/03hQYJ7B"
     }
   ],
   "novita": {
