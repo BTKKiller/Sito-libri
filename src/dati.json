@@ -229,6 +229,13 @@
           "url": "https://www.instagram.com/deborajeric/"
         }
       ]
+    },
+    {
+      "id": "clara-velsanti",
+      "nome": "Clara Velsanti",
+      "foto": "",
+      "link": "",
+      "bio": "Scrive storie di sentimenti, memoria e introspezione, ambientate tra i borghi italiani e il mare. \"Le lettere che il mare non ha avuto\" è il suo romanzo d'esordio, pubblicato con Northbridge Publishing."
     }
   ],
   "libri": [
@@ -896,6 +903,17 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/03hQYJ7B"
+    },
+    {
+      "titolo": "Le lettere che il mare non ha avuto",
+      "autore": "clara-velsanti",
+      "genere": "Romanzi",
+      "descrizione": "Elena Riva torna a Porto delle Ginestre, un piccolo borgo sul mare della Liguria. Una lettera mai spedita riporta a galla diciotto anni di silenzi, un amore interrotto e una verità che nessuno ha avuto il coraggio di raccontare. Un romanzo sull'amore, sulla famiglia, sulla memoria e sul coraggio di ricominciare.",
+      "copertina": "",
+      "prezzo": "Prezzo indicativo: Kindle 5,99 €, copertina flessibile 18,99 €, copertina rigida 27,99 €, gratis con Kindle Unlimited",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/dp/B0HV4Y1NRM"
     }
   ],
   "novita": {
