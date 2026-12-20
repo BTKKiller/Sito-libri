@@ -148,3 +148,6 @@ a.bottone.bottone-secondario:hover { background: #e3efe8; color: #2f5d4a; }
 .newsletter-modulo .ml-form-embedContent:not(.ml-form-successContent) { display: none !important; }
 .newsletter-modulo .ml-form-embedWrapper { border-radius: 14px !important; }
 .newsletter-modulo .ml-form-embedSubmit button.primary { background: #c8862a !important; border-color: #c8862a !important; font-weight: 600 !important; }
+
+article.libro{scroll-margin-top:90px}
+article.libro:target{outline:3px solid var(--ambra);outline-offset:4px}

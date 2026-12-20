@@ -179,7 +179,7 @@ def scheda(libro):
     lingua = libro.get("lingua", "") or "Italiano"
     estero = lingua.lower() != "italiano"
     badge = f'<p class="lingua">Libro in {e(lingua.lower())}</p>' if estero else ""
-    return f"""<article class="libro" data-genere="{e(libro.get("genere", ""))}" data-estero="{"1" if estero else ""}" data-cerca="{e(" ".join([libro["titolo"], autore["nome"], libro.get("genere", ""), lingua]).lower())}">
+    return f"""<article class="libro" id="{evento('libro', libro['titolo'])}" data-genere="{e(libro.get("genere", ""))}" data-estero="{"1" if estero else ""}" data-cerca="{e(" ".join([libro["titolo"], autore["nome"], libro.get("genere", ""), lingua]).lower())}">
   <div class="copertina">{copertina(libro)}</div>
   <div class="libro-testo">
     <p class="genere">{e(libro.get("genere", ""))}<span class="formato">{e(libro.get("formato", ""))}</span></p>
