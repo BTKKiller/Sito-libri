@@ -201,7 +201,21 @@
       "nome": "Eleonora Moccagatta",
       "foto": "",
       "link": "",
-      "bio": "Autrice indipendente. Le piace cambiare genere da un libro all'altro, dalla narrativa ispirata a storie vere al dark fantasy, e cura soprattutto i personaggi, le atmosfere e le emozioni delle sue storie."
+      "bio": "Autrice indipendente. Le piace cambiare genere da un libro all'altro, dalla narrativa ispirata a storie vere al dark fantasy, e cura soprattutto i personaggi, le atmosfere e le emozioni delle sue storie.",
+      "altri_link": [
+        {
+          "testo": "Facebook",
+          "url": "https://www.facebook.com/eleonora.moccagatta.autrice"
+        },
+        {
+          "testo": "Instagram",
+          "url": "https://www.instagram.com/eleonoramoccagatta_autrice/"
+        },
+        {
+          "testo": "TikTok",
+          "url": "https://www.tiktok.com/@eleonora.autrice"
+        }
+      ]
     },
     {
       "id": "debora-jeric",
@@ -856,7 +870,7 @@
       "genere": "Fantasy",
       "descrizione": "Un dark fantasy gotico con streghe, licantropi e poteri dimenticati. Tra magia e antichi misteri, i protagonisti devono fare i conti con il proprio passato e con scelte dalle conseguenze imprevedibili.",
       "copertina": "assets/copertine/la-porta-del-crepuscolo.jpg",
-      "prezzo": "",
+      "prezzo": "Prezzo indicativo: Kindle 3,99 €, copertina flessibile 19,95 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://www.amazon.it/dp/B0GM3C5P5N"
@@ -867,7 +881,7 @@
       "genere": "Romanzi",
       "descrizione": "Una storia vera raccontata da un gatto, Tigro. Tra avventure in casa, incontri improbabili, ironia e tenerezza, Tigro mostra come una casa diventa una famiglia.",
       "copertina": "assets/copertine/pazzurdo.jpg",
-      "prezzo": "",
+      "prezzo": "Prezzo indicativo: Kindle 4,99 €, copertina flessibile 19,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://www.amazon.it/dp/B0HTXFQCK2"
