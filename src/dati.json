@@ -241,8 +241,14 @@
       "id": "simone-lusseni",
       "nome": "Simone Lusseni",
       "foto": "assets/simone-lusseni.jpg",
-      "link": "",
-      "bio": "Autore italiano e ideatore di URBEX ROMA, un progetto dedicato all'esplorazione urbana, ai luoghi abbandonati e allo studio dei fenomeni considerati paranormali. Nei suoi libri racconta le sue esperienze e i suoi metodi di esplorazione e indagine, con attenzione all'osservazione, allo spirito critico, alla sicurezza e al rispetto dei luoghi. Scrive la collana URBEX & MISTERI."
+      "link": "https://www.amazon.com/author/simonelusseni",
+      "bio": "Autore italiano e ideatore di URBEX ROMA, un progetto dedicato all'esplorazione urbana, ai luoghi abbandonati e allo studio dei fenomeni considerati paranormali. Nei suoi libri racconta le sue esperienze e i suoi metodi di esplorazione e indagine, con attenzione all'osservazione, allo spirito critico, alla sicurezza e al rispetto dei luoghi. Scrive la collana URBEX & MISTERI.",
+      "altri_link": [
+        {
+          "testo": "TikTok URBEX ROMA",
+          "url": "https://www.tiktok.com/@d0112358l"
+        }
+      ]
     }
   ],
   "libri": [
@@ -928,7 +934,7 @@
       "genere": "Manuali e quaderni",
       "descrizione": "Una guida pratica all'esplorazione dei luoghi abbandonati, per principianti ed esploratori esperti. Copre attrezzatura, valutazione dei rischi, ricerca storica, aspetti legali, fotografia e video, per esplorare in modo preparato e rispettoso. Collana URBEX & MISTERI.",
       "copertina": "assets/copertine/manuale-urbex.jpg",
-      "prezzo": "Prezzo indicativo: Kindle 5,99 €, copertina flessibile 12,99 €",
+      "prezzo": "Prezzo indicativo: Kindle 5,99 €, copertina flessibile 12,99 €, gratis con Kindle Unlimited",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://www.amazon.it/dp/B0GNPFJ7HT"
@@ -939,7 +945,7 @@
       "genere": "Manuali e quaderni",
       "descrizione": "Il primo volume sul Ghost Hunting: storia, credenze sul paranormale, come funziona la percezione e come si studia un ambiente. Spiega strumenti come rilevatori EMF, registratori EVP, Spirit Box e REM Pod, e come distinguere le anomalie dalle spiegazioni naturali. Collana URBEX & MISTERI.",
       "copertina": "assets/copertine/ombre-luoghi-perduti-1.jpg",
-      "prezzo": "Prezzo indicativo: Kindle 7,99 €, copertina flessibile 17,67 €",
+      "prezzo": "Prezzo indicativo: Kindle 7,99 €, copertina flessibile 17,67 €, gratis con Kindle Unlimited",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://www.amazon.it/dp/B0HTZVJ6JN"
@@ -950,7 +956,7 @@
       "genere": "Manuali e quaderni",
       "descrizione": "Dalla teoria alla pratica: preparazione delle indagini, protocolli, analisi dei dati e verifica dei falsi positivi. Racconta anche alcuni luoghi italiani legati al mistero, separando fonti storiche, testimonianze e leggende, e chiude con psicologia, etica e sicurezza. Collana URBEX & MISTERI.",
       "copertina": "assets/copertine/ombre-luoghi-perduti-2.jpg",
-      "prezzo": "Prezzo indicativo: Kindle 9,99 €, copertina flessibile 21,83 €",
+      "prezzo": "Prezzo indicativo: Kindle 9,99 €, copertina flessibile 21,83 €, gratis con Kindle Unlimited",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://www.amazon.it/dp/B0HTZVQQDL"
@@ -961,7 +967,7 @@
       "genere": "Manuali e quaderni",
       "descrizione": "I due volumi riuniti in un solo libro: dalle origini della ricerca paranormale agli strumenti, dalla preparazione delle sessioni all'analisi critica delle rilevazioni, con casi e luoghi italiani, sicurezza, psicologia ed etica. Collana URBEX & MISTERI.",
       "copertina": "assets/copertine/ombre-luoghi-perduti-integrale.jpg",
-      "prezzo": "Prezzo indicativo: Kindle 12,99 €, copertina flessibile 34,99 €",
+      "prezzo": "Prezzo indicativo: Kindle 12,99 €, copertina flessibile 34,99 €, gratis con Kindle Unlimited",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://www.amazon.it/dp/B0HV16KS7N"
