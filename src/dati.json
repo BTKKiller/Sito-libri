@@ -999,7 +999,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 5,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0FN5WX7D1"
+      "link": "https://www.amazon.it/dp/B0FN5WX7D1",
+      "fuori_novita": true
     },
     {
       "titolo": "Wicked Place",
@@ -1010,7 +1011,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 5,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0CY9WSJWP"
+      "link": "https://www.amazon.it/dp/B0CY9WSJWP",
+      "fuori_novita": true
     },
     {
       "titolo": "Quei bravi ragazzi",
@@ -1021,7 +1023,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 5,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0CZVLJPHX"
+      "link": "https://www.amazon.it/dp/B0CZVLJPHX",
+      "fuori_novita": true
     },
     {
       "titolo": "L'ultima indagine di Frank Sorrentino",
@@ -1032,7 +1035,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 5,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0D54RPZTR"
+      "link": "https://www.amazon.it/dp/B0D54RPZTR",
+      "fuori_novita": true
     },
     {
       "titolo": "Giù le mani dalla mia città",
@@ -1043,7 +1047,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 5,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0CX2NC14K"
+      "link": "https://www.amazon.it/dp/B0CX2NC14K",
+      "fuori_novita": true
     },
     {
       "titolo": "Le radici del male",
@@ -1054,7 +1059,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 5,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0F5J5Z6T8"
+      "link": "https://www.amazon.it/dp/B0F5J5Z6T8",
+      "fuori_novita": true
     },
     {
       "titolo": "Tra dolore e piacere",
@@ -1065,7 +1071,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 5,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0DM2NGMQ2"
+      "link": "https://www.amazon.it/dp/B0DM2NGMQ2",
+      "fuori_novita": true
     },
     {
       "titolo": "Cronaca di una parafilia",
@@ -1076,7 +1083,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 5,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0H668Z1BW"
+      "link": "https://www.amazon.it/dp/B0H668Z1BW",
+      "fuori_novita": true
     },
     {
       "titolo": "Il Bibliotecario",
@@ -1087,7 +1095,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 5,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0D6RYZ1JF"
+      "link": "https://www.amazon.it/dp/B0D6RYZ1JF",
+      "fuori_novita": true
     },
     {
       "titolo": "Tutti contro tutti",
@@ -1098,7 +1107,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 5,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0DHY6CSHV"
+      "link": "https://www.amazon.it/dp/B0DHY6CSHV",
+      "fuori_novita": true
     },
     {
       "titolo": "Delitto a Valle Meritola",
@@ -1109,7 +1119,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 5,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0D33XPCRB"
+      "link": "https://www.amazon.it/dp/B0D33XPCRB",
+      "fuori_novita": true
     },
     {
       "titolo": "Delitto a Somma Flegrea",
@@ -1120,7 +1131,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 6,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0DV41W381"
+      "link": "https://www.amazon.it/dp/B0DV41W381",
+      "fuori_novita": true
     },
     {
       "titolo": "Della forza e della giustizia",
@@ -1142,7 +1154,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 4,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0DX79LG79"
+      "link": "https://www.amazon.it/dp/B0DX79LG79",
+      "fuori_novita": true
     },
     {
       "titolo": "Ginevra e il mostro",
@@ -1153,7 +1166,8 @@
       "prezzo": "Prezzo indicativo: Kindle 2,99 €, copertina flessibile 4,99 €",
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
-      "link": "https://www.amazon.it/dp/B0FGVR8YQK"
+      "link": "https://www.amazon.it/dp/B0FGVR8YQK",
+      "fuori_novita": true
     },
     {
       "titolo": "Confessioni di un alter ego",

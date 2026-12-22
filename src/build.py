@@ -375,7 +375,7 @@ def novita():
     per_titolo = {l["titolo"]: l for l in LIBRI}
     sezioni = []
     # Ultime uscite: gli ultimi libri aggiunti a dati.json, i piu' recenti per primi.
-    uscite = list(reversed(LIBRI))[: nov.get("uscite_quante", 12)]
+    uscite = [l for l in reversed(LIBRI) if not l.get("fuori_novita")][: nov.get("uscite_quante", 12)]
     if uscite:
         sezioni.append(f'<section class="contenitore sezione"><h2>Ultime uscite</h2>{griglia(uscite)}</section>')
     cons = nov.get("consiglio", {})
