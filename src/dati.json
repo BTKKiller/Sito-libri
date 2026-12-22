@@ -255,7 +255,17 @@
       "nome": "Mario Giunti",
       "foto": "assets/mario-giunti.jpg",
       "link": "https://www.amazon.it/stores/author/B0CXPNR86R/about",
-      "bio": "Appassionato di storie nere, misteri urbani e personaggi costretti a fare i conti con la propria coscienza. Scrive di notte, quando la città si fa silenziosa. Ha quattro serie di gialli (Frank Sorrentino, Sara d'Errico, Poppy Sanders e Antonio Brancaccio), due fantasy psicologici e due romanzi contemporanei più leggeri."
+      "bio": "Appassionato di storie nere, misteri urbani e personaggi costretti a fare i conti con la propria coscienza. Scrive di notte, quando la città si fa silenziosa. Ha quattro serie di gialli (Frank Sorrentino, Sara d'Errico, Poppy Sanders e Antonio Brancaccio), due fantasy psicologici e due romanzi contemporanei più leggeri.",
+      "altri_link": [
+        {
+          "testo": "Facebook",
+          "url": "https://www.facebook.com/share/1D4rd8dH4G/"
+        },
+        {
+          "testo": "Instagram",
+          "url": "https://www.instagram.com/mariogiunti56/"
+        }
+      ]
     }
   ],
   "libri": [
