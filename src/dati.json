@@ -266,6 +266,19 @@
           "url": "https://www.instagram.com/mariogiunti56/"
         }
       ]
+    },
+    {
+      "id": "giacomo-bianchi",
+      "nome": "Giacomo Bianchi",
+      "foto": "",
+      "link": "",
+      "bio": "Autore indipendente italiano, nato a Bari e oggi residente a Gran Canaria. Scrive soprattutto gialli, polizieschi e thriller, pubblicati in più lingue.",
+      "altri_link": [
+        {
+          "testo": "Sito ufficiale",
+          "url": "https://www.giacomojbianchi.com"
+        }
+      ]
     }
   ],
   "libri": [
@@ -1200,6 +1213,17 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://www.amazon.it/dp/B0H84G7FFL"
+    },
+    {
+      "titolo": "Omicidi in corsia",
+      "autore": "giacomo-bianchi",
+      "genere": "Gialli",
+      "descrizione": "Thriller medico. Una morte in sala operatoria sembra un incidente, ma l'anestesista Alessio Rinaldi non ci crede. Indagando tra silenzi, farmaci sospetti e documenti alterati, scopre un progetto chiamato Lethe, dove scienza, ambizione e potere si intrecciano.",
+      "copertina": "assets/copertine/omicidi-in-corsia.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 4,99 €, copertina flessibile 13,51 €, gratis con Kindle Unlimited",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/dp/B0H3NTW1LL"
     }
   ],
   "novita": {
