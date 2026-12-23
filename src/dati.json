@@ -271,9 +271,13 @@
       "id": "giacomo-bianchi",
       "nome": "Giacomo Bianchi",
       "foto": "assets/giacomo-bianchi.jpg",
-      "link": "",
-      "bio": "Autore indipendente italiano, nato a Bari e oggi residente a Gran Canaria. Scrive soprattutto gialli, polizieschi e thriller, pubblicati in più lingue.",
+      "link": "https://www.amazon.com/author/giacomobianchi",
+      "bio": "Giacomo Bianchi nasce a Bari nel 1959. Dopo aver vissuto e lavorato per molti anni a Verona, dal 2019 risiede a Gran Canaria. Da sempre appassionato di criminologia e narrativa poliziesca, scrive opere che spaziano dal giallo al noir, dal thriller psicologico alla narrativa storica e autobiografica. Tra le sue opere figurano la serie poliziesca «Bari nera», il thriller medico «Omicidi in corsia», il giallo umoristico «Delitto con scarico» e il suo lavoro più recente, «E se fosse andata diversamente?», un viaggio attraverso 49 scenari alternativi che avrebbero potuto cambiare il corso della storia. La sua scrittura esplora i misteri e le contraddizioni dell'animo umano, raccontando personaggi attraverso le loro fragilità, i loro segreti e le conseguenze delle loro scelte. Per lui, ogni libro è soprattutto un incontro con il lettore: un invito a vivere un'altra storia e, magari, a ritrovare qualcosa di sé tra le pagine di un libro.",
       "altri_link": [
+        {
+          "testo": "Facebook",
+          "url": "https://www.facebook.com/giacomo.j.bianchi59"
+        },
         {
           "testo": "Sito ufficiale",
           "url": "https://www.giacomojbianchi.com"
