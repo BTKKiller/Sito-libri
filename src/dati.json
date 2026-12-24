@@ -283,6 +283,27 @@
           "url": "https://www.giacomojbianchi.com"
         }
       ]
+    },
+    {
+      "id": "jonathan-ruben-salea",
+      "nome": "Jonathan Ruben Salea",
+      "foto": "assets/jonathan-ruben-salea.jpg",
+      "link": "",
+      "bio": "Nato a Milano nel 1983, è autore di «Il Viaggio», «Memento Mori, Stolto», «Maschere» e «Gagarin». «Gagarin» fa parte del suo grande universo narrativo, Il Ciclo dell'Abbandono, che attraversa i secoli e comprende anche «I Cani Vivi», «Nel Fango» e «Novagan», in arrivo.",
+      "altri_link": [
+        {
+          "testo": "Instagram",
+          "url": "https://www.instagram.com/jonathansaleascrittore/"
+        },
+        {
+          "testo": "Threads",
+          "url": "https://www.threads.net/@jonathansaleascrittore"
+        },
+        {
+          "testo": "TikTok",
+          "url": "https://www.tiktok.com/@jonathansaleascrittore"
+        }
+      ]
     }
   ],
   "libri": [
@@ -1228,6 +1249,28 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://www.amazon.it/dp/B0H3NTW1LL"
+    },
+    {
+      "titolo": "Maschere",
+      "autore": "jonathan-ruben-salea",
+      "genere": "Fantascienza",
+      "descrizione": "Romanzo autoconclusivo. La guerra contro le Maschere, alieni mostruosi che sopravvivono solo grazie ai loro esoscheletri, è finita, ma ha rovinato il pianeta per sempre. Jacob Klein, ex soldato dell'ONU, attraversa rovine e un mondo tossico cercando di restare umano.",
+      "copertina": "assets/copertine/maschere.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,69 €, copertina flessibile 10,39 €, gratis con Kindle Unlimited",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/0iulqHDK"
+    },
+    {
+      "titolo": "Gagarin",
+      "autore": "jonathan-ruben-salea",
+      "genere": "Fantascienza",
+      "descrizione": "Space opera intima e sociale, parte del Ciclo dell'Abbandono. Nel 2475, sulla stazione ESSV Levini in orbita intorno a Gagarin, Yoram Mastro conta i giorni che lo separano dai figli lontani. Accanto a lui, l'amico Keven custodisce un segreto che cambierà tutto.",
+      "copertina": "assets/copertine/gagarin.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 2,69 €, copertina flessibile 10,39 €",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/08hAxDzy"
     }
   ],
   "novita": {
