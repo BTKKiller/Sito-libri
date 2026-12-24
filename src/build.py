@@ -559,6 +559,22 @@ def privacy():
     return pagina("privacy.html", "Privacy", corpo)
 
 
+def privacy_turnipaga():
+    # Stesso testo della privacy policy dentro l'app Turni&Paga: se cambia uno, va cambiato anche l'altro.
+    corpo = """<section class="contenitore sezione stretto">
+  <h1>Privacy policy di Turni&amp;Paga</h1>
+  <p>Ultimo aggiornamento: 24 dicembre 2026</p>
+  <p>Turni&amp;Paga è un'app di Andybrightwood. Non raccoglie, non vende e non riceve i tuoi dati: non ha account, pubblicità o statistiche e non usa Internet.</p>
+  <p>I turni, le note, i cicli, le paghe e le impostazioni che inserisci restano salvati sul tuo telefono.</p>
+  <p>Se sul telefono è attivo il backup di Android, una copia dei dati può essere salvata nel tuo account Google, secondo le regole di Google. Puoi disattivarlo dalle impostazioni del telefono.</p>
+  <p>Quando tocchi "Condividi", il testo del riepilogo o della richiesta di cambio turno passa all'app che scegli tu. Da quel momento valgono le regole di quell'app.</p>
+  <p>Per cancellare i dati, disinstalla l'app oppure usa "Cancella dati" nelle impostazioni di Android. L'eventuale copia di backup si elimina dal tuo account Google.</p>
+  <p>Per domande: <a href="mailto:andybrightwood.app@gmail.com?subject=Privacy%20Turni%26Paga">andybrightwood.app@gmail.com</a></p>
+</section>"""
+    return pagina("privacy-turnipaga.html", "Privacy policy di Turni&Paga", corpo,
+                  "Come l'app Android Turni&Paga tratta i dati: restano sul telefono.")
+
+
 def main():
     for nome, fn in [
         ("index.html", home),
@@ -566,6 +582,7 @@ def main():
         ("autori.html", autori),
         ("chi-siamo.html", chi_siamo),
         ("privacy.html", privacy),
+        ("privacy-turnipaga.html", privacy_turnipaga),
         ("pubblica.html", pubblica),
         ("novita.html", novita),
         ("app.html", app),
