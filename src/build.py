@@ -82,7 +82,7 @@ def pagina(file, titolo, corpo, descrizione=None, lingua="it"):
   </div>
   <div class="contenitore piede-riga">
     <p>© {SITO["anno"]} {e(SITO["nome"])}. I libri si acquistano sui negozi dei rispettivi autori.</p>
-    <p><a href="chi-siamo.html">Contatti</a> · <a href="privacy.html">Privacy</a> · <a href="publish-in-italy.html" lang="en">Authors from abroad</a></p>
+    <p><a href="chi-siamo.html">Contatti</a> · {f'<a href="{e(SITO["youtube"])}" target="_blank" rel="noopener" data-goatcounter-click="youtube-piede" data-goatcounter-title="YouTube (piede)">YouTube</a> · ' if SITO.get("youtube") else ""}<a href="privacy.html">Privacy</a> · <a href="publish-in-italy.html" lang="en">Authors from abroad</a></p>
   </div>
 </footer>
 </body>
@@ -300,6 +300,14 @@ def catalogo():
     return pagina("catalogo.html", "Catalogo", corpo, "Tutti gli ebook del sito, divisi per genere.")
 
 
+def youtube_autori():
+    yt = SITO.get("youtube")
+    if not yt:
+        return ""
+    return (f'<p class="sottotitolo">Guarda le presentazioni degli autori sul nostro canale YouTube. '
+            f'<a href="{e(yt)}" target="_blank" rel="noopener" data-goatcounter-click="youtube-autori" data-goatcounter-title="YouTube (Autori)">Vai al canale</a></p>')
+
+
 def autori():
     blocchi = []
     for a in DATI["autori"]:
@@ -348,7 +356,7 @@ def autori():
   });
 })();
 </script>"""
-    corpo = f'<div class="contenitore sezione"><h1>Autori</h1>{ricerca}{"".join(blocchi)}</div>{script}'
+    corpo = f'<div class="contenitore sezione"><h1>Autori</h1>{youtube_autori()}{ricerca}{"".join(blocchi)}</div>{script}'
     return pagina("autori.html", "Autori", corpo, "Gli autori del sito e i loro libri.")
 
 
