@@ -1276,6 +1276,17 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/08hAxDzy"
+    },
+    {
+      "titolo": "Manuale di sopravvivenza a un cuore spezzato",
+      "autore": "giorgia-morey",
+      "genere": "Romanzi",
+      "descrizione": "Un romanzo di Santa Lucenza. Bianca, 34 anni, restauratrice a Bologna, voleva chiedere al suo compagno di sposarla il 14 febbraio, su un'isola del Mediterraneo. Lui la lascia due settimane prima. Lei parte lo stesso, da sola, con un libro di pagine bianche. A Santa Lucenza, d'inverno, ogni giorno una donna dell'isola le regala una regola, e il libro della proposta diventa un manuale di sopravvivenza. Romance contemporaneo di 186 pagine, senza scene esplicite. Si legge anche da solo.",
+      "copertina": "assets/copertine/manuale-di-sopravvivenza.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 3,99 €, copertina flessibile 13,42 €",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/09q6YWla"
     }
   ],
   "novita": {
