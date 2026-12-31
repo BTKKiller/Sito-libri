@@ -1287,6 +1287,17 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/09q6YWla"
+    },
+    {
+      "titolo": "Paolo sa la strada",
+      "autore": "giorgia-morey",
+      "genere": "Romanzi",
+      "descrizione": "La storia vera di un cane diventato cieco, raccontata da lui. Paolo era il numero 14 del canile di Foggia; sei anni dopo ha una famiglia di sette persone, ruba il prosciutto e dorme di nascosto sul letto di Nicolò. Nel 2026 perde la vista. Le gocce alle tre di notte, i campanellini sulle scarpe, il sentiero in giardino e una famiglia che impara a camminargli accanto. Serio sulla malattia, spesso comico nella vita di ogni giorno. 174 pagine, da ragazzi in su.",
+      "copertina": "assets/copertine/paolo-sa-la-strada.jpg",
+      "prezzo": "Prezzo indicativo: Kindle 3,99 €, copertina flessibile 13,42 €",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/03vSH7gZ"
     }
   ],
   "novita": {
