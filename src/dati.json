@@ -309,6 +309,13 @@
           "url": "https://muse.ai/s/universo-amess-gxe6xgxpdxyxnxcxaa/riMqeGFD_-JqLCluWVc4DNzAUejJrhkf2MKHTUHpL2I"
         }
       ]
+    },
+    {
+      "id": "quaderno-aperto",
+      "nome": "Quaderno Aperto",
+      "foto": "assets/quaderno-aperto.jpg",
+      "link": "",
+      "bio": "Quaderno Aperto è il nome con cui Quaderno Aperto Edizioni firma libri pratici da compilare, pensati per essere usati con la penna in mano. La collana Poco alla Volta aiuta a risparmiare a piccoli passi: istruzioni semplici, esempi già compilati, sfide senza date, pagine da colorare e la possibilità di fare una pausa e ripartire senza sensi di colpa. Il primo titolo è «Parto da 1 Euro». In futuro arriveranno altri quaderni per la casa, lo studio e la scuola."
     }
   ],
   "libri": [
@@ -1298,6 +1305,17 @@
       "formato": "Ebook e cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/03vSH7gZ"
+    },
+    {
+      "titolo": "Parto da 1 Euro",
+      "autore": "quaderno-aperto",
+      "genere": "Manuali e quaderni",
+      "descrizione": "Il quaderno del risparmio per principianti, collana Poco alla Volta. Pensato per chi ha poco margine o entrate irregolari: niente date prestampate e niente prediche. Leggi le istruzioni, guardi un esempio già compilato, scrivi i tuoi numeri e colori una casella ogni volta che metti da parte qualcosa. La prima sfida dura 7 giorni e parte da 1 euro; se salti un giorno, scegli come ripartire. 144 pagine in formato grande (21,6 × 27,9 cm), interno in bianco e nero: meglio penne o matite colorate, i pennarelli possono trapassare.",
+      "copertina": "assets/copertine/parto-da-1-euro.jpg",
+      "prezzo": "Prezzo indicativo: copertina flessibile 13,99 €",
+      "formato": "Solo cartaceo",
+      "negozio": "Amazon",
+      "link": "https://amzn.eu/d/0hzmDnOG"
     }
   ],
   "novita": {
