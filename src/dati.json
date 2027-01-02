@@ -320,7 +320,7 @@
     {
       "id": "gennaro-battimo",
       "nome": "Gennaro Battimo",
-      "foto": "",
+      "foto": "assets/gennaro-battimo.jpg",
       "link": "",
       "bio": "Gennaro Battimo nasce a Napoli nel 1968 e cresce a San Giorgio a Cremano, patria di Massimo Troisi, dove vive fino alla maturità classica. A diciotto anni si trasferisce a Pisa per studiare Ingegneria. Dopo la laurea e un anno di servizio civile presso la Biblioteca Comunale di Santa Croce sull'Arno, decide di rimanere in Toscana, testando sulla sua pelle il detto del poeta: \"non può essere mai triste chi può tornare col pensiero a Napoli\". Ama i libri, ma ha cercato invano un manuale su come fare il genitore, senza mai trovarlo. Ama la musica, ma è costretto ad ascoltarla con le cuffiette, perché quella che gli piace viene spesso definita \"anacronistica\", quando gli va bene. Da trent'anni lavora nel campo della sicurezza sul lavoro e tiene corsi di formazione per lavoratori e imprenditori (se la metà degli allievi acquistasse il suo libro, sarebbe ricco).",
       "altri_link": [
@@ -1354,7 +1354,7 @@
       "autore": "gennaro-battimo",
       "genere": "Umorismo",
       "descrizione": "Un piccolo vocabolario nostalgico e ironico su oggetti e parole degli anni Ottanta, dai gettoni alle musicassette. Per far sorridere chi quegli anni li ha vissuti e incuriosire i più giovani.",
-      "copertina": "",
+      "copertina": "assets/copertine/ai-miei-tempi.jpg",
       "prezzo": "Prezzo indicativo: copertina flessibile 13,42 € (ebook in arrivo)",
       "formato": "Solo cartaceo",
       "negozio": "Amazon",
