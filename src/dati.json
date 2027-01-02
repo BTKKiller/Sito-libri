@@ -316,6 +316,27 @@
       "foto": "assets/quaderno-aperto.jpg",
       "link": "",
       "bio": "Quaderno Aperto è il nome con cui Quaderno Aperto Edizioni firma libri pratici da compilare, pensati per essere usati con la penna in mano. La collana Poco alla Volta aiuta a risparmiare a piccoli passi: istruzioni semplici, esempi già compilati, sfide senza date, pagine da colorare e la possibilità di fare una pausa e ripartire senza sensi di colpa. Il primo titolo è «Parto da 1 Euro». In futuro arriveranno altri quaderni per la casa, lo studio e la scuola."
+    },
+    {
+      "id": "gennaro-battimo",
+      "nome": "Gennaro Battimo",
+      "foto": "",
+      "link": "",
+      "bio": "Gennaro Battimo nasce a Napoli nel 1968 e cresce a San Giorgio a Cremano, patria di Massimo Troisi, dove vive fino alla maturità classica. A diciotto anni si trasferisce a Pisa per studiare Ingegneria. Dopo la laurea e un anno di servizio civile presso la Biblioteca Comunale di Santa Croce sull'Arno, decide di rimanere in Toscana, testando sulla sua pelle il detto del poeta: \"non può essere mai triste chi può tornare col pensiero a Napoli\". Ama i libri, ma ha cercato invano un manuale su come fare il genitore, senza mai trovarlo. Ama la musica, ma è costretto ad ascoltarla con le cuffiette, perché quella che gli piace viene spesso definita \"anacronistica\", quando gli va bene. Da trent'anni lavora nel campo della sicurezza sul lavoro e tiene corsi di formazione per lavoratori e imprenditori (se la metà degli allievi acquistasse il suo libro, sarebbe ricco).",
+      "altri_link": [
+        {
+          "testo": "Sito",
+          "url": "https://www.gennarobattimo.it/"
+        },
+        {
+          "testo": "Instagram",
+          "url": "https://www.instagram.com/gennarobattimoscrittore/"
+        },
+        {
+          "testo": "Facebook",
+          "url": "https://www.facebook.com/gennaro.battimo/"
+        }
+      ]
     }
   ],
   "libri": [
@@ -1316,6 +1337,28 @@
       "formato": "Solo cartaceo",
       "negozio": "Amazon",
       "link": "https://amzn.eu/d/0hzmDnOG"
+    },
+    {
+      "titolo": "Sherlock & Olmo. La morte di Mascia Maria",
+      "autore": "gennaro-battimo",
+      "genere": "Gialli",
+      "descrizione": "Un giallo ambientato intorno a una lavanderia automatica. L'indagine su una probabile morte diventa l'occasione per raccontare, con ironia e sensibilità, le storie delle persone che la frequentano, e per parlare di sanità, cultura, donne, amore e studenti fuori sede.",
+      "copertina": "",
+      "prezzo": "Prezzo indicativo: Kindle 4,80 €, copertina flessibile 11,44 €",
+      "formato": "Ebook e cartaceo",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/dp/B0DMTJ2GDV"
+    },
+    {
+      "titolo": "Ai miei tempi. Piccolo vocabolario anni '80",
+      "autore": "gennaro-battimo",
+      "genere": "Umorismo",
+      "descrizione": "Un piccolo vocabolario nostalgico e ironico su oggetti e parole degli anni Ottanta, dai gettoni alle musicassette. Per far sorridere chi quegli anni li ha vissuti e incuriosire i più giovani.",
+      "copertina": "",
+      "prezzo": "Prezzo indicativo: copertina flessibile 13,42 € (ebook in arrivo)",
+      "formato": "Solo cartaceo",
+      "negozio": "Amazon",
+      "link": "https://www.amazon.it/dp/B0HVKPK4VK"
     }
   ],
   "novita": {
