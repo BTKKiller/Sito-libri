@@ -151,3 +151,8 @@ a.bottone.bottone-secondario:hover { background: #e3efe8; color: #2f5d4a; }
 
 article.libro{scroll-margin-top:90px}
 article.libro:target{outline:3px solid var(--ambra);outline-offset:4px}
+
+.altri-modi{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+button.bottone{font-family:inherit;cursor:pointer}
+button.bottone.bottone-secondario{background:transparent;color:#2f5d4a;border:1.5px solid #2f5d4a}
+button.bottone.bottone-secondario:hover{background:#e3efe8}

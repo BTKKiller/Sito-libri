@@ -414,6 +414,20 @@ def novita():
     return pagina("novita.html", "Novità", corpo, "Le ultime uscite e il consiglio del mese.")
 
 
+def altri_modi_email(email, oggetto, en=False):
+    """Alternative al pulsante mailto, per chi non ha un programma di posta configurato."""
+    from urllib.parse import quote
+    gmail = f"https://mail.google.com/mail/?view=cm&fs=1&to={quote(email)}&su={quote(oggetto)}"
+    t = ("If the button does nothing, write to" if en else "Se il pulsante non apre la posta, scrivi a")
+    g = ("Write with Gmail" if en else "Scrivi con Gmail")
+    c = ("Copy address" if en else "Copia l'indirizzo")
+    ok = ("Copied!" if en else "Copiato!")
+    return f"""<p class="nota">{t} <strong>{e(email)}</strong></p>
+  <p class="altri-modi"><a class="bottone bottone-secondario" href="{e(gmail)}" target="_blank" rel="noopener" data-goatcounter-click="scrivi-gmail" data-goatcounter-title="Scrivi con Gmail">{g}</a>
+  <button type="button" class="bottone bottone-secondario copia-email" data-email="{e(email)}" data-ok="{e(ok)}">{c}</button></p>
+  <script>document.querySelectorAll('.copia-email').forEach(function(b){{b.addEventListener('click',function(){{var t=b.textContent;function fatto(){{b.textContent=b.dataset.ok;setTimeout(function(){{b.textContent=t}},2000)}}if(navigator.clipboard){{navigator.clipboard.writeText(b.dataset.email).then(fatto,function(){{prompt('',b.dataset.email)}})}}else{{prompt('',b.dataset.email)}}}})}});</script>"""
+
+
 def pubblica():
     email = SITO.get("email", "")
     oggetto = "Proposta libro per " + SITO["nome"]
@@ -446,7 +460,7 @@ def pubblica():
     <li>In cambio ti chiediamo solo di condividere il sito con i tuoi lettori.</li>
   </ul>
   <p><a class="bottone bottone-grande" href="{e(mailto)}">Scrivici la tua proposta</a></p>
-  <p class="nota">Se il pulsante non apre la posta, scrivi a {e(email)}.</p>
+  {altri_modi_email(email, oggetto)}
   <p class="nota" lang="en">Not Italian? <a href="publish-in-italy.html">Read this page in English</a>.</p>
 </section>"""
     return pagina("pubblica.html", "Pubblica con noi", corpo, "Sei un autore indipendente? Mostra gratis i tuoi libri su questo sito.")
@@ -488,7 +502,7 @@ def publish_en():
     <li>It is free. We only ask you to share the site with your readers.</li>
   </ul>
   <p><a class="bottone bottone-grande" href="{e(mailto)}">Send us your book</a></p>
-  <p class="nota">If the button does not open your email app, write to {e(email)}.</p>
+  {altri_modi_email(email, "Book proposal for " + SITO["nome"], en=True)}
   <p class="nota" lang="it">Sei italiano? <a href="pubblica.html">Leggi la pagina in italiano</a>.</p>
 </section>"""
     return pagina("publish-in-italy.html", "Publish in Italy", corpo, "Independent author from abroad? Show your books to Italian readers for free.", lingua="en")
